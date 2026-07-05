@@ -1,0 +1,2007 @@
+{
+  ".openclaude/settings.local.json": {
+    "mtime": 1783148826.760921,
+    "ast_hash": "c3a12eb57f80fc733be039604eb5bc44",
+    "semantic_hash": "c3a12eb57f80fc733be039604eb5bc44"
+  },
+  "CraftyLauncher/app_pojavlauncher/build.gradle": {
+    "mtime": 1783082838.5825214,
+    "ast_hash": "b1b1b9c1cc68674660174699246b47e6",
+    "semantic_hash": "b1b1b9c1cc68674660174699246b47e6"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/assets/default.json": {
+    "mtime": 1783082839.5835214,
+    "ast_hash": "82553bc7210fde977b42c181a47c4638",
+    "semantic_hash": "82553bc7210fde977b42c181a47c4638"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/assets/launcher_profiles.json": {
+    "mtime": 1783082839.5865214,
+    "ast_hash": "8fe8368c5d724934b87e81b15c1441ef",
+    "semantic_hash": "8fe8368c5d724934b87e81b15c1441ef"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/assets/substitutions.json": {
+    "mtime": 1783082839.5935214,
+    "ast_hash": "99eb59356c970e08d39d5ce02775491f",
+    "semantic_hash": "99eb59356c970e08d39d5ce02775491f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/ipaulpro/afilechooser/FileListAdapter.java": {
+    "mtime": 1783082839.6005216,
+    "ast_hash": "a18456d32b072715805b9a9d91673b6a",
+    "semantic_hash": "a18456d32b072715805b9a9d91673b6a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/CustomSeekbar.java": {
+    "mtime": 1783082839.6025214,
+    "ast_hash": "2fdf4376de0d4cb1f574641a9802b7cc",
+    "semantic_hash": "2fdf4376de0d4cb1f574641a9802b7cc"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/DefocusableScrollView.java": {
+    "mtime": 1783082839.6035216,
+    "ast_hash": "4c764938a2da87d8a29c8dd0a57033bb",
+    "semantic_hash": "4c764938a2da87d8a29c8dd0a57033bb"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/LoggerView.java": {
+    "mtime": 1783082839.6045215,
+    "ast_hash": "7b96dd413fe5c060c21931d93fa048c6",
+    "semantic_hash": "7b96dd413fe5c060c21931d93fa048c6"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/SideDialogView.java": {
+    "mtime": 1783082839.6055214,
+    "ast_hash": "b2bb88a675415d49b461655a98def0d7",
+    "semantic_hash": "b2bb88a675415d49b461655a98def0d7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/SimpleArrayAdapter.java": {
+    "mtime": 1783082839.6055214,
+    "ast_hash": "263348b940591e39c7cff5ba0d03a57e",
+    "semantic_hash": "263348b940591e39c7cff5ba0d03a57e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/mcgui/AccountSpinner.java": {
+    "mtime": 1783082839.6065214,
+    "ast_hash": "6028baadc83ebd20fd1594f3f0b24985",
+    "semantic_hash": "6028baadc83ebd20fd1594f3f0b24985"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/mcgui/LauncherMenuButton.java": {
+    "mtime": 1783082839.6085215,
+    "ast_hash": "1ee089ed72770d97e819f444afe78e5d",
+    "semantic_hash": "1ee089ed72770d97e819f444afe78e5d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/mcgui/MineButton.java": {
+    "mtime": 1783082839.6085215,
+    "ast_hash": "8c42852ce5b014ef7685e928c8f4208b",
+    "semantic_hash": "8c42852ce5b014ef7685e928c8f4208b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/mcgui/MineEditText.java": {
+    "mtime": 1783082839.6085215,
+    "ast_hash": "1f9bf41e2baf8f74e96e40996a2073ff",
+    "semantic_hash": "1f9bf41e2baf8f74e96e40996a2073ff"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/mcgui/ProgressLayout.java": {
+    "mtime": 1783082839.6105216,
+    "ast_hash": "412b95f2734ee3733d9369c94168b27c",
+    "semantic_hash": "412b95f2734ee3733d9369c94168b27c"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/mcgui/TextProgressBar.java": {
+    "mtime": 1783082839.6105216,
+    "ast_hash": "0e7d8dc8c5c25a7774be1310609a5f19",
+    "semantic_hash": "0e7d8dc8c5c25a7774be1310609a5f19"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/mcgui/mcVersionSpinner.java": {
+    "mtime": 1783082839.6105216,
+    "ast_hash": "bb3d44e083c9703a5e40580e71afa52e",
+    "semantic_hash": "bb3d44e083c9703a5e40580e71afa52e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/pickafile/DialogTitleListener.java": {
+    "mtime": 1783082839.6135216,
+    "ast_hash": "193908fdfb2e7a3ff6558c9536aa5262",
+    "semantic_hash": "193908fdfb2e7a3ff6558c9536aa5262"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/pickafile/FileListView.java": {
+    "mtime": 1783082839.6135216,
+    "ast_hash": "f197d19ffb8e1ceca7f9675b6e8306df",
+    "semantic_hash": "f197d19ffb8e1ceca7f9675b6e8306df"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/pickafile/FileSelectedListener.java": {
+    "mtime": 1783082839.6145215,
+    "ast_hash": "2d6ab8a83f2966211a5fe699dfee01da",
+    "semantic_hash": "2d6ab8a83f2966211a5fe699dfee01da"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/kdt/pickafile/SortFileName.java": {
+    "mtime": 1783082839.6155214,
+    "ast_hash": "36fbc493bd3e053b936a6296487bd104",
+    "semantic_hash": "36fbc493bd3e053b936a6296487bd104"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/com/oracle/dalvik/VMLauncher.java": {
+    "mtime": 1783082839.6165214,
+    "ast_hash": "e11ecd0e96bbfb328acc2d0f4b0eee2f",
+    "semantic_hash": "e11ecd0e96bbfb328acc2d0f4b0eee2f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/dalvik/annotation/optimization/CriticalNative.java": {
+    "mtime": 1783082839.6195214,
+    "ast_hash": "b7a403f606b9491e92bc93275ae78e80",
+    "semantic_hash": "b7a403f606b9491e92bc93275ae78e80"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/AWTCanvasView.java": {
+    "mtime": 1783082839.6205215,
+    "ast_hash": "4ca4e22392b8fd362a7ab27c5fb2c001",
+    "semantic_hash": "4ca4e22392b8fd362a7ab27c5fb2c001"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/AWTInputBridge.java": {
+    "mtime": 1783082839.6215215,
+    "ast_hash": "2118c5b43377efa55dcf8da1dcb38151",
+    "semantic_hash": "2118c5b43377efa55dcf8da1dcb38151"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/AWTInputEvent.java": {
+    "mtime": 1783082839.6215215,
+    "ast_hash": "17e80b0d449f2be14ed4866ad0955177",
+    "semantic_hash": "17e80b0d449f2be14ed4866ad0955177"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/Architecture.java": {
+    "mtime": 1783082839.6225214,
+    "ast_hash": "1e62c673cfdd266f7b69a22f52bb09bd",
+    "semantic_hash": "1e62c673cfdd266f7b69a22f52bb09bd"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/BaseActivity.java": {
+    "mtime": 1783082839.6225214,
+    "ast_hash": "19577f59d72418fd7d789f1bf851fe1d",
+    "semantic_hash": "19577f59d72418fd7d789f1bf851fe1d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/CallbackBridge.java": {
+    "mtime": 1783082839.6235216,
+    "ast_hash": "e1075e86ef7f482522f253f847356d44",
+    "semantic_hash": "e1075e86ef7f482522f253f847356d44"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/CriticalNativeTest.java": {
+    "mtime": 1783082839.6235216,
+    "ast_hash": "48eed3a073966c964268c82d250ecbe5",
+    "semantic_hash": "48eed3a073966c964268c82d250ecbe5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/CustomControlsActivity.java": {
+    "mtime": 1783082839.6235216,
+    "ast_hash": "cc2e1b7304ecf85236b593ad57c0ab01",
+    "semantic_hash": "cc2e1b7304ecf85236b593ad57c0ab01"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/EfficientAndroidLWJGLKeycode.java": {
+    "mtime": 1783082839.6245215,
+    "ast_hash": "3449bcf139b0a8702d2d3fa34f30e660",
+    "semantic_hash": "3449bcf139b0a8702d2d3fa34f30e660"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/ExitActivity.java": {
+    "mtime": 1783082839.6245215,
+    "ast_hash": "b09868e252d0da34adf06024713a2a17",
+    "semantic_hash": "b09868e252d0da34adf06024713a2a17"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/FatalErrorActivity.java": {
+    "mtime": 1783082839.6245215,
+    "ast_hash": "a2b0b8d5d2f80f64f608843b2f58aa8a",
+    "semantic_hash": "a2b0b8d5d2f80f64f608843b2f58aa8a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/ImportControlActivity.java": {
+    "mtime": 1783082839.6255214,
+    "ast_hash": "d313e4472ea5d28281eb48782407ab20",
+    "semantic_hash": "d313e4472ea5d28281eb48782407ab20"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/InsetBackground.java": {
+    "mtime": 1783082839.6255214,
+    "ast_hash": "721296e6b956e7949df05be1b0df9058",
+    "semantic_hash": "721296e6b956e7949df05be1b0df9058"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/JAssetInfo.java": {
+    "mtime": 1783082839.6255214,
+    "ast_hash": "d89c7179487c16c83cb4d707e654ff0b",
+    "semantic_hash": "d89c7179487c16c83cb4d707e654ff0b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/JAssets.java": {
+    "mtime": 1783082839.6255214,
+    "ast_hash": "8017774798ea1b6f80cedb7659dd661d",
+    "semantic_hash": "8017774798ea1b6f80cedb7659dd661d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/JVersionList.java": {
+    "mtime": 1783082839.6275215,
+    "ast_hash": "522925e2efd3880714891852b9a5cbb0",
+    "semantic_hash": "522925e2efd3880714891852b9a5cbb0"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/JavaGUILauncherActivity.java": {
+    "mtime": 1783082839.6275215,
+    "ast_hash": "f2737b61641919081cb586d5c0b9f5ac",
+    "semantic_hash": "f2737b61641919081cb586d5c0b9f5ac"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/LauncherActivity.java": {
+    "mtime": 1783082839.6285214,
+    "ast_hash": "bdaabde57d5ab9210da68d0913a86f22",
+    "semantic_hash": "bdaabde57d5ab9210da68d0913a86f22"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/LauncherGLSurface.java": {
+    "mtime": 1783082839.6305215,
+    "ast_hash": "877b796eb451d2cf3dfa91521826f90d",
+    "semantic_hash": "877b796eb451d2cf3dfa91521826f90d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/Logger.java": {
+    "mtime": 1783082839.6305215,
+    "ast_hash": "881f749ed7a11ef5017e9d19d7115898",
+    "semantic_hash": "881f749ed7a11ef5017e9d19d7115898"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/LwjglGlfwKeycode.java": {
+    "mtime": 1783082839.6315215,
+    "ast_hash": "8cdfdce3339cb6069a32713acc293abe",
+    "semantic_hash": "8cdfdce3339cb6069a32713acc293abe"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/MainActivity.java": {
+    "mtime": 1783082839.6315215,
+    "ast_hash": "009ffbadd5ef2bd540a2b058b2c7eb7c",
+    "semantic_hash": "009ffbadd5ef2bd540a2b058b2c7eb7c"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/MissingStorageActivity.java": {
+    "mtime": 1783082839.6315215,
+    "ast_hash": "29ce40fbec9cab57731fd9f737c310b0",
+    "semantic_hash": "29ce40fbec9cab57731fd9f737c310b0"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/NewJREUtil.java": {
+    "mtime": 1783082839.6335216,
+    "ast_hash": "0b6b06c79637fa9cd92feb870f57786a",
+    "semantic_hash": "0b6b06c79637fa9cd92feb870f57786a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/PojavApplication.java": {
+    "mtime": 1783082839.6335216,
+    "ast_hash": "81404928c0fa2bee2787a2224de3554f",
+    "semantic_hash": "81404928c0fa2bee2787a2224de3554f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/ShowErrorActivity.java": {
+    "mtime": 1783082839.6365216,
+    "ast_hash": "36e9842f319942f35681aa2906d02ebc",
+    "semantic_hash": "36e9842f319942f35681aa2906d02ebc"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/SingleTapConfirm.java": {
+    "mtime": 1783082839.6385214,
+    "ast_hash": "53147a43227647119309fdcc6a7c9ca2",
+    "semantic_hash": "53147a43227647119309fdcc6a7c9ca2"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/TestStorageActivity.java": {
+    "mtime": 1783082839.6395214,
+    "ast_hash": "1cb6f19de46d2f98e306ee9b7fc22407",
+    "semantic_hash": "1cb6f19de46d2f98e306ee9b7fc22407"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/Tools.java": {
+    "mtime": 1783082839.6415215,
+    "ast_hash": "3bd75d86636ab76decb7de239478439f",
+    "semantic_hash": "3bd75d86636ab76decb7de239478439f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/authenticator/AuthType.java": {
+    "mtime": 1783082839.6435215,
+    "ast_hash": "9e7069c0408cd095f99fcbb904c93113",
+    "semantic_hash": "9e7069c0408cd095f99fcbb904c93113"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/authenticator/BackgroundLogin.java": {
+    "mtime": 1783082839.6445215,
+    "ast_hash": "6b399af4caef23931d0fe172c784de14",
+    "semantic_hash": "6b399af4caef23931d0fe172c784de14"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/authenticator/accounts/Account.java": {
+    "mtime": 1783082839.6455214,
+    "ast_hash": "d1ce8134a911ed05d135b6a4bd1493c9",
+    "semantic_hash": "d1ce8134a911ed05d135b6a4bd1493c9"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/authenticator/accounts/Accounts.java": {
+    "mtime": 1783082839.6465216,
+    "ast_hash": "5b9bd799ae7b842bdc859c1a406ec95e",
+    "semantic_hash": "5b9bd799ae7b842bdc859c1a406ec95e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/authenticator/accounts/SkinHeadRenderer.java": {
+    "mtime": 1783082839.6465216,
+    "ast_hash": "03e6537f1212110f0974241eb66b6e83",
+    "semantic_hash": "03e6537f1212110f0974241eb66b6e83"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/authenticator/impl/CommonLoginUtils.java": {
+    "mtime": 1783082839.6475215,
+    "ast_hash": "e5226fe5b3fd3567e7b5b21814bdbf14",
+    "semantic_hash": "e5226fe5b3fd3567e7b5b21814bdbf14"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/authenticator/impl/ElyByBackgroundLogin.java": {
+    "mtime": 1783082839.6485214,
+    "ast_hash": "57e1a3a66ddaae5df244aa1d64e8599d",
+    "semantic_hash": "57e1a3a66ddaae5df244aa1d64e8599d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/authenticator/impl/MicrosoftBackgroundLogin.java": {
+    "mtime": 1783082839.6485214,
+    "ast_hash": "21d6db3c1328994628d157d341d14d1c",
+    "semantic_hash": "21d6db3c1328994628d157d341d14d1c"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/authenticator/impl/PresentedException.java": {
+    "mtime": 1783082839.6515214,
+    "ast_hash": "99812ed14173a786170bff58a4d86d99",
+    "semantic_hash": "99812ed14173a786170bff58a4d86d99"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/authenticator/listener/LoginListener.java": {
+    "mtime": 1783082839.6535215,
+    "ast_hash": "e8c4b4711dbdc83e71dae205b2fcf661",
+    "semantic_hash": "e8c4b4711dbdc83e71dae205b2fcf661"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/authenticator/model/OAuthTokenResponse.java": {
+    "mtime": 1783082839.6545215,
+    "ast_hash": "f09adc0348f70727602bd57826fd7b7e",
+    "semantic_hash": "f09adc0348f70727602bd57826fd7b7e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/colorselector/AlphaSelectionListener.java": {
+    "mtime": 1783082839.6555214,
+    "ast_hash": "0e2761279252a3b38588c51fe4e00514",
+    "semantic_hash": "0e2761279252a3b38588c51fe4e00514"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/colorselector/AlphaView.java": {
+    "mtime": 1783082839.6575215,
+    "ast_hash": "ab123b094c015cbfccf4a1b8f07c393a",
+    "semantic_hash": "ab123b094c015cbfccf4a1b8f07c393a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/colorselector/ColorSelectionListener.java": {
+    "mtime": 1783082839.6575215,
+    "ast_hash": "7cc7233b81886aed69e0076cc202fc35",
+    "semantic_hash": "7cc7233b81886aed69e0076cc202fc35"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/colorselector/ColorSelector.java": {
+    "mtime": 1783082839.6585214,
+    "ast_hash": "c256c18580e334f4a5dc1b49af56f1d7",
+    "semantic_hash": "c256c18580e334f4a5dc1b49af56f1d7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/colorselector/ColorSideBySideView.java": {
+    "mtime": 1783082839.6595216,
+    "ast_hash": "12e2f79bcb9c4608bd318e8e5705d4a5",
+    "semantic_hash": "12e2f79bcb9c4608bd318e8e5705d4a5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/colorselector/HueSelectionListener.java": {
+    "mtime": 1783082839.6595216,
+    "ast_hash": "88cea90bd4ff3e396c3f5b07c93acea7",
+    "semantic_hash": "88cea90bd4ff3e396c3f5b07c93acea7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/colorselector/HueView.java": {
+    "mtime": 1783082839.6605215,
+    "ast_hash": "07145ca19f7554edc7bd6d9e21378799",
+    "semantic_hash": "07145ca19f7554edc7bd6d9e21378799"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/colorselector/RectangleSelectionListener.java": {
+    "mtime": 1783082839.6615214,
+    "ast_hash": "9407e7f3c9f93c64c1c7c9e33c0abe3f",
+    "semantic_hash": "9407e7f3c9f93c64c1c7c9e33c0abe3f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/colorselector/SVRectangleView.java": {
+    "mtime": 1783082839.6625214,
+    "ast_hash": "6e32cc1ea7802383b3f237341420d499",
+    "semantic_hash": "6e32cc1ea7802383b3f237341420d499"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/contracts/OpenDocumentWithExtension.java": {
+    "mtime": 1783082839.6645215,
+    "ast_hash": "6f887c7ce2a806e6b57caaa9d5850f36",
+    "semantic_hash": "6f887c7ce2a806e6b57caaa9d5850f36"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/ControlButtonMenuListener.java": {
+    "mtime": 1783082839.6655214,
+    "ast_hash": "220c0ddd247a34e6b0b63412d26c6cf1",
+    "semantic_hash": "220c0ddd247a34e6b0b63412d26c6cf1"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/ControlData.java": {
+    "mtime": 1783082839.6675215,
+    "ast_hash": "23ed1085976034dd19a3319194054af8",
+    "semantic_hash": "23ed1085976034dd19a3319194054af8"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/ControlDrawerData.java": {
+    "mtime": 1783082839.6675215,
+    "ast_hash": "d46b762fb1df1d5fffc4358a12b4e981",
+    "semantic_hash": "d46b762fb1df1d5fffc4358a12b4e981"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/ControlJoystickData.java": {
+    "mtime": 1783082839.6695216,
+    "ast_hash": "bda77c0391644aec0bb76abf41a928c2",
+    "semantic_hash": "bda77c0391644aec0bb76abf41a928c2"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/ControlLayout.java": {
+    "mtime": 1783082839.6695216,
+    "ast_hash": "c086d7b5b162d0e617b21a8c180285da",
+    "semantic_hash": "c086d7b5b162d0e617b21a8c180285da"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/CustomControls.java": {
+    "mtime": 1783082839.6705215,
+    "ast_hash": "f798a20dfde56ecf605e876d887401a1",
+    "semantic_hash": "f798a20dfde56ecf605e876d887401a1"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/EditorExitable.java": {
+    "mtime": 1783082839.6715214,
+    "ast_hash": "9ba49b38b169e16a26966dc14301fc68",
+    "semantic_hash": "9ba49b38b169e16a26966dc14301fc68"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/LayoutBitmaps.java": {
+    "mtime": 1783082839.6715214,
+    "ast_hash": "d8c4f1fb852337b843c8e57a4141a02a",
+    "semantic_hash": "d8c4f1fb852337b843c8e57a4141a02a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/LayoutConverter.java": {
+    "mtime": 1783082839.6725214,
+    "ast_hash": "97375894d7fc56f22b405a64d1ec9fe9",
+    "semantic_hash": "97375894d7fc56f22b405a64d1ec9fe9"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/LayoutSanitizer.java": {
+    "mtime": 1783082839.6735215,
+    "ast_hash": "08795edfed257ef926ef69452146bae5",
+    "semantic_hash": "08795edfed257ef926ef69452146bae5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/buttons/BackgroundTint.java": {
+    "mtime": 1783082839.6745214,
+    "ast_hash": "0a8f2a908172c343c9150d27e1c1a006",
+    "semantic_hash": "0a8f2a908172c343c9150d27e1c1a006"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/buttons/ControlButton.java": {
+    "mtime": 1783082839.6745214,
+    "ast_hash": "3c409fb7110937500e3f60b1b0e9780b",
+    "semantic_hash": "3c409fb7110937500e3f60b1b0e9780b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/buttons/ControlDrawer.java": {
+    "mtime": 1783082839.6765215,
+    "ast_hash": "8915a5cab299d3a03833849d4677e78b",
+    "semantic_hash": "8915a5cab299d3a03833849d4677e78b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/buttons/ControlInterface.java": {
+    "mtime": 1783082839.6775215,
+    "ast_hash": "cdf8c558636f03c621306b50880887d1",
+    "semantic_hash": "cdf8c558636f03c621306b50880887d1"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/buttons/ControlJoystick.java": {
+    "mtime": 1783082839.6795216,
+    "ast_hash": "d68f6a819cf48ad23f08067483380d72",
+    "semantic_hash": "d68f6a819cf48ad23f08067483380d72"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/buttons/ControlSubButton.java": {
+    "mtime": 1783082839.6805215,
+    "ast_hash": "e26e0b25e87bf33358ff8daca7d908a0",
+    "semantic_hash": "e26e0b25e87bf33358ff8daca7d908a0"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/gamepad/DefaultDataProvider.java": {
+    "mtime": 1783082839.6815214,
+    "ast_hash": "1f0c7343a58c3bfc8042345781e45949",
+    "semantic_hash": "1f0c7343a58c3bfc8042345781e45949"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/gamepad/DirectGamepad.java": {
+    "mtime": 1783082839.6815214,
+    "ast_hash": "fb8b217e168f2c4c7c961bbc4db19250",
+    "semantic_hash": "fb8b217e168f2c4c7c961bbc4db19250"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/gamepad/Gamepad.java": {
+    "mtime": 1783082839.6825216,
+    "ast_hash": "198dbb2de9e141b0b49fdc0906f5913f",
+    "semantic_hash": "198dbb2de9e141b0b49fdc0906f5913f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/gamepad/GamepadButton.java": {
+    "mtime": 1783082839.6835215,
+    "ast_hash": "7fc8302bbe5abaf33526ae8e3cba8db8",
+    "semantic_hash": "7fc8302bbe5abaf33526ae8e3cba8db8"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/gamepad/GamepadDataProvider.java": {
+    "mtime": 1783082839.6845214,
+    "ast_hash": "6111172c6415add98b6ae6490c1be1c3",
+    "semantic_hash": "6111172c6415add98b6ae6490c1be1c3"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/gamepad/GamepadDpad.java": {
+    "mtime": 1783082839.6855214,
+    "ast_hash": "1c3980ab12311c83c886d6d15277d6f3",
+    "semantic_hash": "1c3980ab12311c83c886d6d15277d6f3"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/gamepad/GamepadEmulatedButton.java": {
+    "mtime": 1783082839.6855214,
+    "ast_hash": "4d064a6f3c7df0f394d29c24a5c4b743",
+    "semantic_hash": "4d064a6f3c7df0f394d29c24a5c4b743"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/gamepad/GamepadJoystick.java": {
+    "mtime": 1783082839.6865215,
+    "ast_hash": "2b5d8888590add694810396a048e90b8",
+    "semantic_hash": "2b5d8888590add694810396a048e90b8"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/gamepad/GamepadMap.java": {
+    "mtime": 1783082839.6875215,
+    "ast_hash": "db1e9d55f0ce1375062612cd8b9ed6e9",
+    "semantic_hash": "db1e9d55f0ce1375062612cd8b9ed6e9"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/gamepad/GamepadMapStore.java": {
+    "mtime": 1783082839.6885214,
+    "ast_hash": "48f5a5b49b1f7bcddf942f2c1b85a0e5",
+    "semantic_hash": "48f5a5b49b1f7bcddf942f2c1b85a0e5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/gamepad/GamepadMapperAdapter.java": {
+    "mtime": 1783082839.6925216,
+    "ast_hash": "a7f2ce475885b26a7ec1c52a8363c4ba",
+    "semantic_hash": "a7f2ce475885b26a7ec1c52a8363c4ba"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/handleview/ActionButtonInterface.java": {
+    "mtime": 1783082839.6945214,
+    "ast_hash": "847d52c614d5a27ce8f34a6760196390",
+    "semantic_hash": "847d52c614d5a27ce8f34a6760196390"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/handleview/ActionRow.java": {
+    "mtime": 1783082839.6955214,
+    "ast_hash": "b6c631e18ffd3ad84f19410c54e3bcca",
+    "semantic_hash": "b6c631e18ffd3ad84f19410c54e3bcca"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/handleview/AddSubButton.java": {
+    "mtime": 1783082839.6955214,
+    "ast_hash": "b68ba794eae90050744ca6450eaf523b",
+    "semantic_hash": "b68ba794eae90050744ca6450eaf523b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/handleview/CloneButton.java": {
+    "mtime": 1783082839.6975214,
+    "ast_hash": "ef91e758e488fdf403dda490d8f1c5a4",
+    "semantic_hash": "ef91e758e488fdf403dda490d8f1c5a4"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/handleview/ControlHandleView.java": {
+    "mtime": 1783082839.6985214,
+    "ast_hash": "57eeafd2f3b36a7d6b33fbb900de912d",
+    "semantic_hash": "57eeafd2f3b36a7d6b33fbb900de912d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/handleview/DeleteButton.java": {
+    "mtime": 1783082839.6995215,
+    "ast_hash": "0acf4741d781da916523e0303b96d8e0",
+    "semantic_hash": "0acf4741d781da916523e0303b96d8e0"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/handleview/DrawerPullButton.java": {
+    "mtime": 1783082839.6995215,
+    "ast_hash": "088609d5f1b4b925513935ea25f3ea87",
+    "semantic_hash": "088609d5f1b4b925513935ea25f3ea87"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/handleview/EditControlSideDialog.java": {
+    "mtime": 1783082839.7005215,
+    "ast_hash": "f442e0c21337d53f2695601b4850cce5",
+    "semantic_hash": "f442e0c21337d53f2695601b4850cce5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/keyboard/AwtCharSender.java": {
+    "mtime": 1783082839.7015214,
+    "ast_hash": "1cdd1b221ba7f2edeed84fb7b89ddf77",
+    "semantic_hash": "1cdd1b221ba7f2edeed84fb7b89ddf77"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/keyboard/CharacterSenderStrategy.java": {
+    "mtime": 1783082839.7025216,
+    "ast_hash": "f2d0b6a789325bd6250d899264325230",
+    "semantic_hash": "f2d0b6a789325bd6250d899264325230"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/keyboard/LwjglCharSender.java": {
+    "mtime": 1783082839.7035215,
+    "ast_hash": "5891da83ba6ad7560974f150d26f2cc9",
+    "semantic_hash": "5891da83ba6ad7560974f150d26f2cc9"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/keyboard/TouchCharInput.java": {
+    "mtime": 1783082839.7035215,
+    "ast_hash": "147d0a042736a415b95a874af1f2846e",
+    "semantic_hash": "147d0a042736a415b95a874af1f2846e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/AbstractTouchpad.java": {
+    "mtime": 1783082839.7055216,
+    "ast_hash": "a4f0c5660708e50b6c0b78bafe80f4f9",
+    "semantic_hash": "a4f0c5660708e50b6c0b78bafe80f4f9"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/AndroidPointerCapture.java": {
+    "mtime": 1783082839.7065215,
+    "ast_hash": "ee767bea9d9737584c46617167e35991",
+    "semantic_hash": "ee767bea9d9737584c46617167e35991"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/CursorContainer.java": {
+    "mtime": 1783082839.7065215,
+    "ast_hash": "3236ae09955d1a53d56c1d15f6504547",
+    "semantic_hash": "3236ae09955d1a53d56c1d15f6504547"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/DistanceGesture.java": {
+    "mtime": 1783082839.7075214,
+    "ast_hash": "c2f7de3af2d06cb6f9ef1eb8f949a2b7",
+    "semantic_hash": "c2f7de3af2d06cb6f9ef1eb8f949a2b7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/DropGesture.java": {
+    "mtime": 1783082839.7105215,
+    "ast_hash": "8ba13173c2d4e41e2385c31b8f9d6c16",
+    "semantic_hash": "8ba13173c2d4e41e2385c31b8f9d6c16"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/GyroControl.java": {
+    "mtime": 1783082839.7115214,
+    "ast_hash": "ec73ede682c96b088dd96fa258cacaf0",
+    "semantic_hash": "ec73ede682c96b088dd96fa258cacaf0"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/HotbarView.java": {
+    "mtime": 1783082839.7125216,
+    "ast_hash": "185b38501e7cc9c82133266981c43dcf",
+    "semantic_hash": "185b38501e7cc9c82133266981c43dcf"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/InGUIEventProcessor.java": {
+    "mtime": 1783082839.7135215,
+    "ast_hash": "f75478254dc0a308291e4d7e4735156b",
+    "semantic_hash": "f75478254dc0a308291e4d7e4735156b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/InGameEventProcessor.java": {
+    "mtime": 1783082839.7135215,
+    "ast_hash": "1a7f1d24003f7f25b6d2a7b0edad5e65",
+    "semantic_hash": "1a7f1d24003f7f25b6d2a7b0edad5e65"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/LeftClickGesture.java": {
+    "mtime": 1783082839.7175214,
+    "ast_hash": "4ff879d91286ff12f6fe84f8632f322a",
+    "semantic_hash": "4ff879d91286ff12f6fe84f8632f322a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/PointerTracker.java": {
+    "mtime": 1783082839.7195215,
+    "ast_hash": "508824b6624d24ee6d169dd19bdea012",
+    "semantic_hash": "508824b6624d24ee6d169dd19bdea012"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/RightClickGesture.java": {
+    "mtime": 1783082839.7195215,
+    "ast_hash": "367447d424f414c8513c3eb578cc45f5",
+    "semantic_hash": "367447d424f414c8513c3eb578cc45f5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/Scroller.java": {
+    "mtime": 1783082839.7205215,
+    "ast_hash": "119adb5d05ea698dbc74dd6b8acfd77f",
+    "semantic_hash": "119adb5d05ea698dbc74dd6b8acfd77f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/TapDetector.java": {
+    "mtime": 1783082839.7225215,
+    "ast_hash": "d9761773e38894039c7e31dc06f68514",
+    "semantic_hash": "d9761773e38894039c7e31dc06f68514"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/TouchEventProcessor.java": {
+    "mtime": 1783082839.7225215,
+    "ast_hash": "a1e9830d00b0e2ad96bd0491bce83162",
+    "semantic_hash": "a1e9830d00b0e2ad96bd0491bce83162"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/customcontrols/mouse/ValidatorGesture.java": {
+    "mtime": 1783082839.7235215,
+    "ast_hash": "3312cbc6c405cca8e717e9a54ae78863",
+    "semantic_hash": "3312cbc6c405cca8e717e9a54ae78863"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/downloader/AcquireableTaskMetadata.java": {
+    "mtime": 1783082839.7255216,
+    "ast_hash": "644e227c6057feb15dfe8a082a44c828",
+    "semantic_hash": "644e227c6057feb15dfe8a082a44c828"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/downloader/BytesCopiedListener.java": {
+    "mtime": 1783082839.7255216,
+    "ast_hash": "c9a8a178af2d7f6046037b33daa8fdf4",
+    "semantic_hash": "c9a8a178af2d7f6046037b33daa8fdf4"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/downloader/CheckFileOnDiskTask.java": {
+    "mtime": 1783082839.7265215,
+    "ast_hash": "e66975aff06ecea61eb67d90f71497a7",
+    "semantic_hash": "e66975aff06ecea61eb67d90f71497a7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/downloader/CompleteMetadataTask.java": {
+    "mtime": 1783082839.7275214,
+    "ast_hash": "56b3249d7021e265eeb5c4a2190fabb1",
+    "semantic_hash": "56b3249d7021e265eeb5c4a2190fabb1"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/downloader/DownloadFileTask.java": {
+    "mtime": 1783082839.7275214,
+    "ast_hash": "373d9a4008ce1514dd9ce0ff9d00cfd3",
+    "semantic_hash": "373d9a4008ce1514dd9ce0ff9d00cfd3"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/downloader/Downloader.java": {
+    "mtime": 1783082839.7275214,
+    "ast_hash": "c592aebfa450b270d1be36cf78d5d232",
+    "semantic_hash": "c592aebfa450b270d1be36cf78d5d232"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/downloader/DownloaderTask.java": {
+    "mtime": 1783082839.7285216,
+    "ast_hash": "5301476ac57c238612fbe85ffc62ed6e",
+    "semantic_hash": "5301476ac57c238612fbe85ffc62ed6e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/downloader/TaskMetadata.java": {
+    "mtime": 1783082839.7285216,
+    "ast_hash": "6416b8b18970706cc681d358e87983d4",
+    "semantic_hash": "6416b8b18970706cc681d358e87983d4"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/extra/ExtraConstants.java": {
+    "mtime": 1783082839.7315214,
+    "ast_hash": "fbbf889f94c5a7b4954886ca3fa141ad",
+    "semantic_hash": "fbbf889f94c5a7b4954886ca3fa141ad"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/extra/ExtraCore.java": {
+    "mtime": 1783082839.7335215,
+    "ast_hash": "677f4b5c84f90cc3fc1bb9c5af603d24",
+    "semantic_hash": "677f4b5c84f90cc3fc1bb9c5af603d24"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/extra/ExtraListener.java": {
+    "mtime": 1783082839.7335215,
+    "ast_hash": "6782e085dc90ea913c542fba8e649e7d",
+    "semantic_hash": "6782e085dc90ea913c542fba8e649e7d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/BTAInstallFragment.java": {
+    "mtime": 1783082839.7345214,
+    "ast_hash": "8be7e7e39c58ab20fc70786f01bd44fb",
+    "semantic_hash": "8be7e7e39c58ab20fc70786f01bd44fb"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/DeleteConfirmDialogFragment.java": {
+    "mtime": 1783082839.7345214,
+    "ast_hash": "a429792606744852b7c443487a7a862f",
+    "semantic_hash": "a429792606744852b7c443487a7a862f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/ElyByLoginFragment.java": {
+    "mtime": 1783082839.7365215,
+    "ast_hash": "9ebd1ac1f8462d95acd00c70eb6bf684",
+    "semantic_hash": "9ebd1ac1f8462d95acd00c70eb6bf684"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/FabricInstallFragment.java": {
+    "mtime": 1783082839.7365215,
+    "ast_hash": "aeb62471a9423785685d5689cc3ec2f8",
+    "semantic_hash": "aeb62471a9423785685d5689cc3ec2f8"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/FabriclikeInstallFragment.java": {
+    "mtime": 1783082839.7365215,
+    "ast_hash": "f4ad79bb9778836683b76263d5d8f432",
+    "semantic_hash": "f4ad79bb9778836683b76263d5d8f432"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/FileSelectorFragment.java": {
+    "mtime": 1783082839.7375214,
+    "ast_hash": "65515636266137edb7366b38fbc06c95",
+    "semantic_hash": "65515636266137edb7366b38fbc06c95"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/ForgeInstallFragment.java": {
+    "mtime": 1783082839.7395215,
+    "ast_hash": "7f8270bc3ec12effb7d4eac663618bcf",
+    "semantic_hash": "7f8270bc3ec12effb7d4eac663618bcf"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/ForgelikeInstallFragment.java": {
+    "mtime": 1783082839.7395215,
+    "ast_hash": "6aafe283a136e378aeaa85ee0f25da15",
+    "semantic_hash": "6aafe283a136e378aeaa85ee0f25da15"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/GamepadMapperFragment.java": {
+    "mtime": 1783082839.7395215,
+    "ast_hash": "17c379dc2e4ab5e8681c5b0fcf92a1cc",
+    "semantic_hash": "17c379dc2e4ab5e8681c5b0fcf92a1cc"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/InstanceEditorFragment.java": {
+    "mtime": 1783082839.7415214,
+    "ast_hash": "d872b46ed80122635ba78797e0c9462a",
+    "semantic_hash": "d872b46ed80122635ba78797e0c9462a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/LegacyFabricInstallFragment.java": {
+    "mtime": 1783082839.7415214,
+    "ast_hash": "e63d9c34be847a6aeb7b1cc8d7ddd1e7",
+    "semantic_hash": "e63d9c34be847a6aeb7b1cc8d7ddd1e7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/LocalLoginFragment.java": {
+    "mtime": 1783082839.7415214,
+    "ast_hash": "c4b8ae4833db529dd25e9c34604497e0",
+    "semantic_hash": "c4b8ae4833db529dd25e9c34604497e0"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/MainMenuFragment.java": {
+    "mtime": 1783082839.7415214,
+    "ast_hash": "b7df10289353f09b12b7c6b321416a6d",
+    "semantic_hash": "b7df10289353f09b12b7c6b321416a6d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/MicrosoftLoginFragment.java": {
+    "mtime": 1783082839.7425215,
+    "ast_hash": "5b6b2f48e9e4b9e3ca3f9e95e1800b36",
+    "semantic_hash": "5b6b2f48e9e4b9e3ca3f9e95e1800b36"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/ModVersionListFragment.java": {
+    "mtime": 1783082839.7425215,
+    "ast_hash": "08e2aac610e688ef7dbb9db826540d17",
+    "semantic_hash": "08e2aac610e688ef7dbb9db826540d17"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/NeoforgeInstallFragment.java": {
+    "mtime": 1783082839.7425215,
+    "ast_hash": "2927cff39e21b76f2ec43851a691659b",
+    "semantic_hash": "2927cff39e21b76f2ec43851a691659b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/OAuthFragment.java": {
+    "mtime": 1783082839.7435215,
+    "ast_hash": "2b82b79bb132d1c7e1099c992373f485",
+    "semantic_hash": "2b82b79bb132d1c7e1099c992373f485"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/OptiFineInstallFragment.java": {
+    "mtime": 1783082839.7435215,
+    "ast_hash": "8457ca12b61e66d3d5186dbc8b8e21ca",
+    "semantic_hash": "8457ca12b61e66d3d5186dbc8b8e21ca"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/ProfileTypeSelectFragment.java": {
+    "mtime": 1783082839.7435215,
+    "ast_hash": "7cf873bd08b05335d9946c0e572e5c46",
+    "semantic_hash": "7cf873bd08b05335d9946c0e572e5c46"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/QuiltInstallFragment.java": {
+    "mtime": 1783082839.7445214,
+    "ast_hash": "23197f0c4db42739a8c353118ce1ca85",
+    "semantic_hash": "23197f0c4db42739a8c353118ce1ca85"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/SearchModFragment.java": {
+    "mtime": 1783082839.7445214,
+    "ast_hash": "295a2c017a852e0a06ad24369fe0cab5",
+    "semantic_hash": "295a2c017a852e0a06ad24369fe0cab5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/SelectAuthFragment.java": {
+    "mtime": 1783082839.7455215,
+    "ast_hash": "5b40b5a0d86250ca3f93b30094378feb",
+    "semantic_hash": "5b40b5a0d86250ca3f93b30094378feb"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/fragments/WebViewCompletionFragment.java": {
+    "mtime": 1783082839.7465215,
+    "ast_hash": "3babfe0a133da56faab4bf0c484f4fdf",
+    "semantic_hash": "3babfe0a133da56faab4bf0c484f4fdf"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/imgcropper/BitmapCropBehaviour.java": {
+    "mtime": 1783082839.7475214,
+    "ast_hash": "adfe8576ba6bc6e961e382aad6b9a73f",
+    "semantic_hash": "adfe8576ba6bc6e961e382aad6b9a73f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/imgcropper/CropperBehaviour.java": {
+    "mtime": 1783082839.7485216,
+    "ast_hash": "b1b47c462ed0a69b3e1143bc288600f5",
+    "semantic_hash": "b1b47c462ed0a69b3e1143bc288600f5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/imgcropper/CropperView.java": {
+    "mtime": 1783082839.7495215,
+    "ast_hash": "16705fca4c6c6998b976c75a363198f5",
+    "semantic_hash": "16705fca4c6c6998b976c75a363198f5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/imgcropper/RegionDecoderCropBehaviour.java": {
+    "mtime": 1783082839.7545214,
+    "ast_hash": "3fc48d59432f3f9a12164c6160729b1f",
+    "semantic_hash": "3fc48d59432f3f9a12164c6160729b1f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/instances/DisplayInstance.java": {
+    "mtime": 1783082839.7555215,
+    "ast_hash": "1c0fe57c740c8992b82b961a4719bae7",
+    "semantic_hash": "1c0fe57c740c8992b82b961a4719bae7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/instances/Instance.java": {
+    "mtime": 1783082839.7555215,
+    "ast_hash": "9113a6ff19c4a9ef3af03b615c3f5941",
+    "semantic_hash": "9113a6ff19c4a9ef3af03b615c3f5941"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/instances/InstanceAdapter.java": {
+    "mtime": 1783082839.7565215,
+    "ast_hash": "cfc05fc60385c0553632d4c981dff659",
+    "semantic_hash": "cfc05fc60385c0553632d4c981dff659"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/instances/InstanceAdapterExtra.java": {
+    "mtime": 1783082839.7565215,
+    "ast_hash": "7e6977fcacea97ab7bd871a374ae6fa7",
+    "semantic_hash": "7e6977fcacea97ab7bd871a374ae6fa7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/instances/InstanceIconProvider.java": {
+    "mtime": 1783082839.7575214,
+    "ast_hash": "420ce2045949470ecdf443ee43128b2d",
+    "semantic_hash": "420ce2045949470ecdf443ee43128b2d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/instances/InstanceInstaller.java": {
+    "mtime": 1783082839.7585216,
+    "ast_hash": "b4ba9fff7e1b8599be4cf31bc3419e14",
+    "semantic_hash": "b4ba9fff7e1b8599be4cf31bc3419e14"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/instances/InstanceSetter.java": {
+    "mtime": 1783082839.7585216,
+    "ast_hash": "096d2975f6db0f99e721903121f976ca",
+    "semantic_hash": "096d2975f6db0f99e721903121f976ca"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/instances/Instances.java": {
+    "mtime": 1783082839.7595215,
+    "ast_hash": "4506136a6924dc9ce1e04dbdf3b1108e",
+    "semantic_hash": "4506136a6924dc9ce1e04dbdf3b1108e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/instances/profcompat/ProfileBody.java": {
+    "mtime": 1783082839.7605214,
+    "ast_hash": "e386a46acc369bdf69d578c5b9a515ba",
+    "semantic_hash": "e386a46acc369bdf69d578c5b9a515ba"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/instances/profcompat/ProfileWatcher.java": {
+    "mtime": 1783082839.7605214,
+    "ast_hash": "dca8890e5b9613a1fcd2b9c892810ed4",
+    "semantic_hash": "dca8890e5b9613a1fcd2b9c892810ed4"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/instances/profcompat/Profiles.java": {
+    "mtime": 1783082839.7615216,
+    "ast_hash": "21f3d5e563766c4ad7be0ad0790865ec",
+    "semantic_hash": "21f3d5e563766c4ad7be0ad0790865ec"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/lifecycle/ActivityRunnable.java": {
+    "mtime": 1783082839.7625215,
+    "ast_hash": "e79582f958b9e79241942755c00a129c",
+    "semantic_hash": "e79582f958b9e79241942755c00a129c"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/lifecycle/ContextAwareDoneListener.java": {
+    "mtime": 1783082839.7625215,
+    "ast_hash": "cacf9f31bbcf91d8e04d19455b641431",
+    "semantic_hash": "cacf9f31bbcf91d8e04d19455b641431"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/lifecycle/ContextExecutor.java": {
+    "mtime": 1783082839.7635214,
+    "ast_hash": "b04433587dd320d84bb96e09e3eeddbf",
+    "semantic_hash": "b04433587dd320d84bb96e09e3eeddbf"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/lifecycle/ContextExecutorTask.java": {
+    "mtime": 1783082839.7645214,
+    "ast_hash": "60ba77912843d6a1ffe10929d7fec4fd",
+    "semantic_hash": "60ba77912843d6a1ffe10929d7fec4fd"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/lifecycle/LifecycleAwareAlertDialog.java": {
+    "mtime": 1783082839.7645214,
+    "ast_hash": "8d02b428500c091da13e1f52205bf0ae",
+    "semantic_hash": "8d02b428500c091da13e1f52205bf0ae"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/mirrors/DownloadMirror.java": {
+    "mtime": 1783082839.7655215,
+    "ast_hash": "228a06da33f75ded2f98adffaf179de7",
+    "semantic_hash": "228a06da33f75ded2f98adffaf179de7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/mirrors/MirrorTamperedException.java": {
+    "mtime": 1783082839.7695215,
+    "ast_hash": "22095c8b8743033004f8f38a41926c12",
+    "semantic_hash": "22095c8b8743033004f8f38a41926c12"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/BTADownloadTask.java": {
+    "mtime": 1783082839.7705214,
+    "ast_hash": "577135b5d7a7465bad99594ca187ae1b",
+    "semantic_hash": "577135b5d7a7465bad99594ca187ae1b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/BTAUtils.java": {
+    "mtime": 1783082839.7715216,
+    "ast_hash": "c81a859d91ed3f0564ccf33b55f4fa7e",
+    "semantic_hash": "c81a859d91ed3f0564ccf33b55f4fa7e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/BTAVersionListAdapter.java": {
+    "mtime": 1783082839.7725215,
+    "ast_hash": "2537e1d571ac0173713726b7b23e8a21",
+    "semantic_hash": "2537e1d571ac0173713726b7b23e8a21"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/ComparableVersionString.java": {
+    "mtime": 1783082839.7735214,
+    "ast_hash": "ca316d30e045916d849fdfbd8c564a14",
+    "semantic_hash": "ca316d30e045916d849fdfbd8c564a14"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/FabricVersion.java": {
+    "mtime": 1783082839.7745214,
+    "ast_hash": "81000489bcbc0af36e0a6c7b2e9610bf",
+    "semantic_hash": "81000489bcbc0af36e0a6c7b2e9610bf"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/FabriclikeUtils.java": {
+    "mtime": 1783082839.7745214,
+    "ast_hash": "6222309fbaa67cdd320bb4a1028d64f6",
+    "semantic_hash": "6222309fbaa67cdd320bb4a1028d64f6"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/ForgelikeUtils.java": {
+    "mtime": 1783082839.7755215,
+    "ast_hash": "867f0182c9a6870c31bd467c6e538643",
+    "semantic_hash": "867f0182c9a6870c31bd467c6e538643"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/ForgelikeVersionListAdapter.java": {
+    "mtime": 1783082839.7755215,
+    "ast_hash": "2a29fe7311c75ed3dfd01215a2c6bd12",
+    "semantic_hash": "2a29fe7311c75ed3dfd01215a2c6bd12"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/ForgelikeVersionListHandler.java": {
+    "mtime": 1783082839.7765214,
+    "ast_hash": "1ba8f13cb80840ed6b3cd723f82094bc",
+    "semantic_hash": "1ba8f13cb80840ed6b3cd723f82094bc"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/ModloaderDownloadListener.java": {
+    "mtime": 1783082839.7765214,
+    "ast_hash": "6151b3a2229329a6390168070e6fd53b",
+    "semantic_hash": "6151b3a2229329a6390168070e6fd53b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/ModloaderListenerProxy.java": {
+    "mtime": 1783082839.7775214,
+    "ast_hash": "23a047025ee74b77551bf75204b563c4",
+    "semantic_hash": "23a047025ee74b77551bf75204b563c4"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/OFDownloadPageScraper.java": {
+    "mtime": 1783082839.7795215,
+    "ast_hash": "9ad04b544d1cc611f95e711c1ceaff3a",
+    "semantic_hash": "9ad04b544d1cc611f95e711c1ceaff3a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/OptiFineDownloadTask.java": {
+    "mtime": 1783082839.7805214,
+    "ast_hash": "e03e1abdc0fa52cb42bbf852a1d47254",
+    "semantic_hash": "e03e1abdc0fa52cb42bbf852a1d47254"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/OptiFineScraper.java": {
+    "mtime": 1783082839.7815216,
+    "ast_hash": "8b70186a8cc195c515d903dabc55ab49",
+    "semantic_hash": "8b70186a8cc195c515d903dabc55ab49"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/OptiFineUtils.java": {
+    "mtime": 1783082839.7825215,
+    "ast_hash": "655831c7e635cffe3f73b92134444ce6",
+    "semantic_hash": "655831c7e635cffe3f73b92134444ce6"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/OptiFineVersionListAdapter.java": {
+    "mtime": 1783082839.7835214,
+    "ast_hash": "097c449e0bd4f8572fafa801d1b82022",
+    "semantic_hash": "097c449e0bd4f8572fafa801d1b82022"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/ModItemAdapter.java": {
+    "mtime": 1783082839.7845216,
+    "ast_hash": "7d442dea2744b882f1a174942fa2e9ad",
+    "semantic_hash": "7d442dea2744b882f1a174942fa2e9ad"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/SelfReferencingFuture.java": {
+    "mtime": 1783082839.7845216,
+    "ast_hash": "c86172c11df7612f31b53265b3b3f74d",
+    "semantic_hash": "c86172c11df7612f31b53265b3b3f74d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/api/ApiHandler.java": {
+    "mtime": 1783082839.7855215,
+    "ast_hash": "e065e43299eea3213eb00edbd3ed34d8",
+    "semantic_hash": "e065e43299eea3213eb00edbd3ed34d8"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/api/CommonApi.java": {
+    "mtime": 1783082839.7855215,
+    "ast_hash": "7f9a1f2dcc92d837128899725330df28",
+    "semantic_hash": "7f9a1f2dcc92d837128899725330df28"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/api/CurseforgeApi.java": {
+    "mtime": 1783082839.7865214,
+    "ast_hash": "ab76de211a852147896586326b2cd69b",
+    "semantic_hash": "ab76de211a852147896586326b2cd69b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/api/ModLoader.java": {
+    "mtime": 1783082839.7885215,
+    "ast_hash": "61dc799bb24b7ae02f2f517d3e1c56e5",
+    "semantic_hash": "61dc799bb24b7ae02f2f517d3e1c56e5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/api/ModpackApi.java": {
+    "mtime": 1783082839.7885215,
+    "ast_hash": "8f4e7730070fbc722d74847a338f0d9e",
+    "semantic_hash": "8f4e7730070fbc722d74847a338f0d9e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/api/ModpackInstaller.java": {
+    "mtime": 1783082839.7895215,
+    "ast_hash": "64353954d4ce13bf3ec2cb1d5d896598",
+    "semantic_hash": "64353954d4ce13bf3ec2cb1d5d896598"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/api/ModrinthApi.java": {
+    "mtime": 1783082839.7895215,
+    "ast_hash": "9fa7eb71ad46d7f98f91a7de628d54cb",
+    "semantic_hash": "9fa7eb71ad46d7f98f91a7de628d54cb"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/imagecache/DownloadImageTask.java": {
+    "mtime": 1783082839.7905214,
+    "ast_hash": "c0173335d6532e40881bd7776f19861a",
+    "semantic_hash": "c0173335d6532e40881bd7776f19861a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/imagecache/IconCacheJanitor.java": {
+    "mtime": 1783082839.7905214,
+    "ast_hash": "aeedc5c2025da6ad7ca2f014012b669d",
+    "semantic_hash": "aeedc5c2025da6ad7ca2f014012b669d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/imagecache/ImageReceiver.java": {
+    "mtime": 1783082839.7915215,
+    "ast_hash": "024ed69ec6b583a772bb173c519977bf",
+    "semantic_hash": "024ed69ec6b583a772bb173c519977bf"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/imagecache/ModIconCache.java": {
+    "mtime": 1783082839.7915215,
+    "ast_hash": "688d3ec9d0e33d927e8732af3c597206",
+    "semantic_hash": "688d3ec9d0e33d927e8732af3c597206"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/imagecache/ReadFromDiskTask.java": {
+    "mtime": 1783082839.7915215,
+    "ast_hash": "5913a987124a6fa725b8773fc98e0c8b",
+    "semantic_hash": "5913a987124a6fa725b8773fc98e0c8b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/models/Constants.java": {
+    "mtime": 1783082839.7915215,
+    "ast_hash": "28a308e5643837927d470d4ee1d4c134",
+    "semantic_hash": "28a308e5643837927d470d4ee1d4c134"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/models/CurseManifest.java": {
+    "mtime": 1783082839.7925215,
+    "ast_hash": "385f50b05a2b72ea4c5840e82ea445f3",
+    "semantic_hash": "385f50b05a2b72ea4c5840e82ea445f3"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/models/ModDetail.java": {
+    "mtime": 1783082839.7925215,
+    "ast_hash": "6d60caaf7057804139a73de1eeed2dd3",
+    "semantic_hash": "6d60caaf7057804139a73de1eeed2dd3"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/models/ModItem.java": {
+    "mtime": 1783082839.7925215,
+    "ast_hash": "e7f7ea70b7512f9b4dfe34d9674d8a91",
+    "semantic_hash": "e7f7ea70b7512f9b4dfe34d9674d8a91"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/models/ModSource.java": {
+    "mtime": 1783082839.7925215,
+    "ast_hash": "f0e6ed95effe89114df1c494ba77e1bc",
+    "semantic_hash": "f0e6ed95effe89114df1c494ba77e1bc"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/models/ModrinthIndex.java": {
+    "mtime": 1783082839.7935214,
+    "ast_hash": "e569ec792a56830303266510950d2496",
+    "semantic_hash": "e569ec792a56830303266510950d2496"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/models/SearchFilters.java": {
+    "mtime": 1783082839.7935214,
+    "ast_hash": "7db9946653864a1e9e9ce62cbb100a0a",
+    "semantic_hash": "7db9946653864a1e9e9ce62cbb100a0a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/modloaders/modpacks/models/SearchResult.java": {
+    "mtime": 1783082839.7935214,
+    "ast_hash": "28a74b0e009c0eb70d0cf880f0f108d5",
+    "semantic_hash": "28a74b0e009c0eb70d0cf880f0f108d5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/multirt/MultiRTConfigDialog.java": {
+    "mtime": 1783082839.7945216,
+    "ast_hash": "072200b231a63865a24024dcc78699ad",
+    "semantic_hash": "072200b231a63865a24024dcc78699ad"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/multirt/MultiRTUtils.java": {
+    "mtime": 1783082839.7955215,
+    "ast_hash": "3a22b5704ae8865602adbe5a7de14725",
+    "semantic_hash": "3a22b5704ae8865602adbe5a7de14725"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/multirt/RTRecyclerViewAdapter.java": {
+    "mtime": 1783082839.7955215,
+    "ast_hash": "f0cea75a2675d0309ad83e4a4980126a",
+    "semantic_hash": "f0cea75a2675d0309ad83e4a4980126a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/multirt/RTSpinnerAdapter.java": {
+    "mtime": 1783082839.7955215,
+    "ast_hash": "7550fe28654989ca8c36aa5f220a2ba8",
+    "semantic_hash": "7550fe28654989ca8c36aa5f220a2ba8"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/multirt/Runtime.java": {
+    "mtime": 1783082839.7965214,
+    "ast_hash": "dd78cc6e3b05359ed71cfe9266ac18d8",
+    "semantic_hash": "dd78cc6e3b05359ed71cfe9266ac18d8"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/plugins/LibraryPlugin.java": {
+    "mtime": 1783082839.7965214,
+    "ast_hash": "3ffa330ddd0734ba0906617adebda5ce",
+    "semantic_hash": "3ffa330ddd0734ba0906617adebda5ce"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/prefs/BackButtonPreference.java": {
+    "mtime": 1783082839.7975214,
+    "ast_hash": "b994cdd94836221854fcbfde8ef800e9",
+    "semantic_hash": "b994cdd94836221854fcbfde8ef800e9"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/prefs/CustomSeekBarPreference.java": {
+    "mtime": 1783082839.7975214,
+    "ast_hash": "0505033033177694f0c8539ba0babc89",
+    "semantic_hash": "0505033033177694f0c8539ba0babc89"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/prefs/GamepadRemapPreference.java": {
+    "mtime": 1783082839.7985215,
+    "ast_hash": "76f4c6278ccdfaf5ab5cf6764b4e7f4e",
+    "semantic_hash": "76f4c6278ccdfaf5ab5cf6764b4e7f4e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/prefs/LauncherPreferences.java": {
+    "mtime": 1783082839.7995214,
+    "ast_hash": "c256ef7dcca5a68e3fc46009dff853ab",
+    "semantic_hash": "c256ef7dcca5a68e3fc46009dff853ab"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/prefs/QuickSettingSideDialog.java": {
+    "mtime": 1783082839.7995214,
+    "ast_hash": "2ef384674053e50b706889c5230c70a8",
+    "semantic_hash": "2ef384674053e50b706889c5230c70a8"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/prefs/screens/LauncherPreferenceControlFragment.java": {
+    "mtime": 1783082839.8005214,
+    "ast_hash": "5f8dffc7b04c623d1baa52c1547e3292",
+    "semantic_hash": "5f8dffc7b04c623d1baa52c1547e3292"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/prefs/screens/LauncherPreferenceExperimentalFragment.java": {
+    "mtime": 1783082839.8015215,
+    "ast_hash": "b39921136465294c66db1f10176524d8",
+    "semantic_hash": "b39921136465294c66db1f10176524d8"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/prefs/screens/LauncherPreferenceFragment.java": {
+    "mtime": 1783082839.8015215,
+    "ast_hash": "8aab2be82eb8683f91aea72f2d0ba25e",
+    "semantic_hash": "8aab2be82eb8683f91aea72f2d0ba25e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/prefs/screens/LauncherPreferenceJavaFragment.java": {
+    "mtime": 1783082839.8015215,
+    "ast_hash": "f6b9eeb64dea418e49f42f48a26da05d",
+    "semantic_hash": "f6b9eeb64dea418e49f42f48a26da05d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/prefs/screens/LauncherPreferenceMiscellaneousFragment.java": {
+    "mtime": 1783082839.8015215,
+    "ast_hash": "e0c2a46aeb905ceecd0eec95625e4889",
+    "semantic_hash": "e0c2a46aeb905ceecd0eec95625e4889"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/prefs/screens/LauncherPreferenceVideoFragment.java": {
+    "mtime": 1783082839.8025215,
+    "ast_hash": "8a448c2955551b2958fc74df86e1750e",
+    "semantic_hash": "8a448c2955551b2958fc74df86e1750e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/profiles/VersionListAdapter.java": {
+    "mtime": 1783082839.8025215,
+    "ast_hash": "ad38edd7b91ab8544ff2abedfaa3e91e",
+    "semantic_hash": "ad38edd7b91ab8544ff2abedfaa3e91e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/profiles/VersionSelectorDialog.java": {
+    "mtime": 1783082839.8035214,
+    "ast_hash": "8dd0339179fdb54d1cc655390e534ca9",
+    "semantic_hash": "8dd0339179fdb54d1cc655390e534ca9"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/profiles/VersionSelectorListener.java": {
+    "mtime": 1783082839.8035214,
+    "ast_hash": "36204e0f17e6cf98474713b994c2d0c9",
+    "semantic_hash": "36204e0f17e6cf98474713b994c2d0c9"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/progresskeeper/DownloaderProgressWrapper.java": {
+    "mtime": 1783082839.8055215,
+    "ast_hash": "4462ac8c09ca32a05922e8e1fda76e10",
+    "semantic_hash": "4462ac8c09ca32a05922e8e1fda76e10"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/progresskeeper/ProgressKeeper.java": {
+    "mtime": 1783082839.8055215,
+    "ast_hash": "3a7011402ffe4cd90ec708e833b6862a",
+    "semantic_hash": "3a7011402ffe4cd90ec708e833b6862a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/progresskeeper/ProgressListener.java": {
+    "mtime": 1783082839.8055215,
+    "ast_hash": "789dbf7e7001a1a34f7eb78a29aa7766",
+    "semantic_hash": "789dbf7e7001a1a34f7eb78a29aa7766"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/progresskeeper/ProgressState.java": {
+    "mtime": 1783082839.8065214,
+    "ast_hash": "fad7a0f185b61347b4300d11b121f51f",
+    "semantic_hash": "fad7a0f185b61347b4300d11b121f51f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/progresskeeper/TaskCountListener.java": {
+    "mtime": 1783082839.8065214,
+    "ast_hash": "0cf081d3adcf5f94671be8aaf0f7f653",
+    "semantic_hash": "0cf081d3adcf5f94671be8aaf0f7f653"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/render/SurfaceProvider.java": {
+    "mtime": 1783082839.8065214,
+    "ast_hash": "debd94b84649f3b6f38bd5cd0a06e347",
+    "semantic_hash": "debd94b84649f3b6f38bd5cd0a06e347"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/render/SurfaceViewSurfaceProvider.java": {
+    "mtime": 1783082839.8075216,
+    "ast_hash": "ca9be38a007f304b015af5e62d21a780",
+    "semantic_hash": "ca9be38a007f304b015af5e62d21a780"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/render/TextureViewSurfaceProvider.java": {
+    "mtime": 1783082839.8075216,
+    "ast_hash": "49a3f671e7ff0c469fbd93c2044bde69",
+    "semantic_hash": "49a3f671e7ff0c469fbd93c2044bde69"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/scoped/FolderProvider.java": {
+    "mtime": 1783082839.8075216,
+    "ast_hash": "0e13c04cde37dbada13b1d66427c564f",
+    "semantic_hash": "0e13c04cde37dbada13b1d66427c564f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/services/GameService.java": {
+    "mtime": 1783082839.8085215,
+    "ast_hash": "7493595dedf46c19c4b9551456922b09",
+    "semantic_hash": "7493595dedf46c19c4b9551456922b09"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/services/ProgressService.java": {
+    "mtime": 1783082839.8085215,
+    "ast_hash": "fffde10a7efd4f68a775aa315a16ae0f",
+    "semantic_hash": "fffde10a7efd4f68a775aa315a16ae0f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/services/ProgressServiceKeeper.java": {
+    "mtime": 1783082839.8095214,
+    "ast_hash": "62a1dac798b0a1e31b3eee7ed20b5de7",
+    "semantic_hash": "62a1dac798b0a1e31b3eee7ed20b5de7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/tasks/AsyncAssetManager.java": {
+    "mtime": 1783082839.8095214,
+    "ast_hash": "14dd6b2c217b30b4032bb830d090fe6d",
+    "semantic_hash": "14dd6b2c217b30b4032bb830d090fe6d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/tasks/AsyncVersionList.java": {
+    "mtime": 1783082839.8095214,
+    "ast_hash": "7b952784fcb5b86fe72fd3a6bb137411",
+    "semantic_hash": "7b952784fcb5b86fe72fd3a6bb137411"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/tasks/MoJsonDownloader.java": {
+    "mtime": 1783082839.8105214,
+    "ast_hash": "9d7e33b1bd9a8066f397c680bd53ed89",
+    "semantic_hash": "9d7e33b1bd9a8066f397c680bd53ed89"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/tasks/MoJsonExtras.java": {
+    "mtime": 1783082839.8105214,
+    "ast_hash": "aab8764876e5a92a92519c5771abb860",
+    "semantic_hash": "aab8764876e5a92a92519c5771abb860"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/tasks/NativesExtractor.java": {
+    "mtime": 1783082839.8115215,
+    "ast_hash": "d8bc02939fd41b07c2269343be768f8a",
+    "semantic_hash": "d8bc02939fd41b07c2269343be768f8a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/tasks/SpeedCalculator.java": {
+    "mtime": 1783082839.8115215,
+    "ast_hash": "d2d8e8e649a816687d1103398a626e6b",
+    "semantic_hash": "d2d8e8e649a816687d1103398a626e6b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/CropperUtils.java": {
+    "mtime": 1783082839.8125215,
+    "ast_hash": "7659639068f43e9f5922762f5dfdb719",
+    "semantic_hash": "7659639068f43e9f5922762f5dfdb719"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/DateUtils.java": {
+    "mtime": 1783082839.8125215,
+    "ast_hash": "94ee819b6370f78c5ec835f501fe1479",
+    "semantic_hash": "94ee819b6370f78c5ec835f501fe1479"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/DownloadUtils.java": {
+    "mtime": 1783082839.8125215,
+    "ast_hash": "b2abf9848a78af3d5e7eb8509f7895ed",
+    "semantic_hash": "b2abf9848a78af3d5e7eb8509f7895ed"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/FileUtils.java": {
+    "mtime": 1783082839.8125215,
+    "ast_hash": "c3d449d6eefd1e0e99d6d8ec533e9319",
+    "semantic_hash": "c3d449d6eefd1e0e99d6d8ec533e9319"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/FilteredSubList.java": {
+    "mtime": 1783082839.8135214,
+    "ast_hash": "95c3c9becf567f32c361297c59986f38",
+    "semantic_hash": "95c3c9becf567f32c361297c59986f38"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/GLInfoUtils.java": {
+    "mtime": 1783082839.8135214,
+    "ast_hash": "47e96b222aa4c6c380f736a8798ee27a",
+    "semantic_hash": "47e96b222aa4c6c380f736a8798ee27a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/GameOptionsUtils.java": {
+    "mtime": 1783082839.8135214,
+    "ast_hash": "8d7f716a98271b6e0d6e0d6783891ca9",
+    "semantic_hash": "8d7f716a98271b6e0d6e0d6783891ca9"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/GsonJsonUtils.java": {
+    "mtime": 1783082839.8145216,
+    "ast_hash": "28d6beee21d3e4b24dda0ee3e6f76de2",
+    "semantic_hash": "28d6beee21d3e4b24dda0ee3e6f76de2"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/HashUtils.java": {
+    "mtime": 1783082839.8145216,
+    "ast_hash": "d85ab120f9769af8254b36b7a677932b",
+    "semantic_hash": "d85ab120f9769af8254b36b7a677932b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/JREUtils.java": {
+    "mtime": 1783082839.8145216,
+    "ast_hash": "823d495cbd95db37c761c4c495d27484",
+    "semantic_hash": "823d495cbd95db37c761c4c495d27484"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/JSONUtils.java": {
+    "mtime": 1783082839.8155215,
+    "ast_hash": "11b87060e01f639319b5180018c76806",
+    "semantic_hash": "11b87060e01f639319b5180018c76806"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/LocaleUtils.java": {
+    "mtime": 1783082839.8155215,
+    "ast_hash": "524e685ce8db7ea58727ce449f6ee740",
+    "semantic_hash": "524e685ce8db7ea58727ce449f6ee740"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/MCOptionUtils.java": {
+    "mtime": 1783082839.8165214,
+    "ast_hash": "4ed8412fef74dc842287ff0819b8681f",
+    "semantic_hash": "4ed8412fef74dc842287ff0819b8681f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/MathUtils.java": {
+    "mtime": 1783082839.8165214,
+    "ast_hash": "884214887744f32e0ee8e01fb1159ab0",
+    "semantic_hash": "884214887744f32e0ee8e01fb1159ab0"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/MatrixUtils.java": {
+    "mtime": 1783082839.8165214,
+    "ast_hash": "1cf7e43540b13649015318f2bca8b44c",
+    "semantic_hash": "1cf7e43540b13649015318f2bca8b44c"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/MavenNameUtils.java": {
+    "mtime": 1783082839.8175216,
+    "ast_hash": "72dd0bca1a0c7341c51280e6bbc189e3",
+    "semantic_hash": "72dd0bca1a0c7341c51280e6bbc189e3"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/MesaUtils.java": {
+    "mtime": 1783082839.8175216,
+    "ast_hash": "25f1fc328a57d314ef23637a112698c5",
+    "semantic_hash": "25f1fc328a57d314ef23637a112698c5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/NotificationUtils.java": {
+    "mtime": 1783082839.8175216,
+    "ast_hash": "240e02d40d72a7cf08b7a0adf38751fa",
+    "semantic_hash": "240e02d40d72a7cf08b7a0adf38751fa"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/OldVersionsUtils.java": {
+    "mtime": 1783082839.8185215,
+    "ast_hash": "6997bcb952a88a7c02fcf69da68ae896",
+    "semantic_hash": "6997bcb952a88a7c02fcf69da68ae896"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/RendererCompatUtil.java": {
+    "mtime": 1783082839.8185215,
+    "ast_hash": "edf71ea4f8369c9577d820da18fe3589",
+    "semantic_hash": "edf71ea4f8369c9577d820da18fe3589"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/SignatureCheckUtil.java": {
+    "mtime": 1783082839.8185215,
+    "ast_hash": "a113703ec4581395ad5b29b382d58953",
+    "semantic_hash": "a113703ec4581395ad5b29b382d58953"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/ZipUtils.java": {
+    "mtime": 1783082839.8195214,
+    "ast_hash": "dfb55dacf51d80dd78c73e191ddf3f9c",
+    "semantic_hash": "dfb55dacf51d80dd78c73e191ddf3f9c"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/interfaces/SimpleItemSelectedListener.java": {
+    "mtime": 1783082839.8195214,
+    "ast_hash": "7a296858f7c570807d84c45569242d10",
+    "semantic_hash": "7a296858f7c570807d84c45569242d10"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/interfaces/SimpleSeekBarListener.java": {
+    "mtime": 1783082839.8195214,
+    "ast_hash": "b594f41c7f97aa0b93ca6631d559419c",
+    "semantic_hash": "b594f41c7f97aa0b93ca6631d559419c"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/interfaces/SimpleTextWatcher.java": {
+    "mtime": 1783082839.8205214,
+    "ast_hash": "5d1763d5dbfe87d95c24017c5b855516",
+    "semantic_hash": "5d1763d5dbfe87d95c24017c5b855516"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/jre/GameRunner.java": {
+    "mtime": 1783082839.8215215,
+    "ast_hash": "21bed714be65344f01336100d70fa35e",
+    "semantic_hash": "21bed714be65344f01336100d70fa35e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/jre/JavaRunner.java": {
+    "mtime": 1783082839.8215215,
+    "ast_hash": "c0e0963886c28bfe5b552da54024e83e",
+    "semantic_hash": "c0e0963886c28bfe5b552da54024e83e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/jre/RuntimeSelectionException.java": {
+    "mtime": 1783082839.8225214,
+    "ast_hash": "683b439cc9021deab96645fa420e466b",
+    "semantic_hash": "683b439cc9021deab96645fa420e466b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/jre/VMLoadException.java": {
+    "mtime": 1783082839.8225214,
+    "ast_hash": "7f46677f6db6606d7912f7d20478cdbd",
+    "semantic_hash": "7f46677f6db6606d7912f7d20478cdbd"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/memory/MemoryHoleFinder.java": {
+    "mtime": 1783082839.8225214,
+    "ast_hash": "1f87d5212d05a482cfac65249ce3e073",
+    "semantic_hash": "1f87d5212d05a482cfac65249ce3e073"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/utils/memory/SelfMapsParser.java": {
+    "mtime": 1783082839.8235214,
+    "ast_hash": "b6e7b157bc2f246da92813549f4a03aa",
+    "semantic_hash": "b6e7b157bc2f246da92813549f4a03aa"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/value/ClientInfo.java": {
+    "mtime": 1783082839.8235214,
+    "ast_hash": "1e34c3cdf63ca229ebe6fd0e8e7dd790",
+    "semantic_hash": "1e34c3cdf63ca229ebe6fd0e8e7dd790"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/value/DependentLibrary.java": {
+    "mtime": 1783082839.8235214,
+    "ast_hash": "1dbe26dcf6a978b6dc275bbad1813fef",
+    "semantic_hash": "1dbe26dcf6a978b6dc275bbad1813fef"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/value/ExtractSettings.java": {
+    "mtime": 1783082839.8245215,
+    "ast_hash": "69c30c19b4fce931d4ff4c5904c72c32",
+    "semantic_hash": "69c30c19b4fce931d4ff4c5904c72c32"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/value/LibraryArtifact.java": {
+    "mtime": 1783082839.8245215,
+    "ast_hash": "b9036115213f2ae2e81d3962a0fcd06e",
+    "semantic_hash": "b9036115213f2ae2e81d3962a0fcd06e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/value/LibrarySubstitution.java": {
+    "mtime": 1783082839.8255215,
+    "ast_hash": "70c8cbc182dd2164dd06cbd11acb543c",
+    "semantic_hash": "70c8cbc182dd2164dd06cbd11acb543c"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/value/MoJsonRule.java": {
+    "mtime": 1783082839.8255215,
+    "ast_hash": "a668833a752cfbbef914dcae2580f82d",
+    "semantic_hash": "a668833a752cfbbef914dcae2580f82d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/value/NativeLibraryExtractable.java": {
+    "mtime": 1783082839.8255215,
+    "ast_hash": "d1c2f36981bee57663cb6e2273d60b71",
+    "semantic_hash": "d1c2f36981bee57663cb6e2273d60b71"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/java/net/kdt/pojavlaunch/value/SubstitutionMap.java": {
+    "mtime": 1783082839.8265214,
+    "ast_hash": "29f57405f680e637b8af992413de8d1d",
+    "semantic_hash": "29f57405f680e637b8af992413de8d1d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/affinity.c": {
+    "mtime": 1783082839.8275216,
+    "ast_hash": "2380f86ecc20d15e719a926dabd67f73",
+    "semantic_hash": "2380f86ecc20d15e719a926dabd67f73"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/awt_bridge.c": {
+    "mtime": 1783082839.8275216,
+    "ast_hash": "89d157a0008b4e099415216cd77c564f",
+    "semantic_hash": "89d157a0008b4e099415216cd77c564f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/awt_xawt/dummy.c": {
+    "mtime": 1783082839.8285215,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/awt_xawt/xawt_fake.c": {
+    "mtime": 1783082839.8285215,
+    "ast_hash": "7ae7876dab87cefa806e358d547d69cf",
+    "semantic_hash": "7ae7876dab87cefa806e358d547d69cf"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/driver_helper/android_namespace_func.h": {
+    "mtime": 1783082839.8285215,
+    "ast_hash": "7f696d7ab8d0b81ca01088152a979066",
+    "semantic_hash": "7f696d7ab8d0b81ca01088152a979066"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/driver_helper/arm64_func_locator.c": {
+    "mtime": 1783082839.8295214,
+    "ast_hash": "314889e33b2d4b85e379b5f9953c70e3",
+    "semantic_hash": "314889e33b2d4b85e379b5f9953c70e3"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/driver_helper/fake_dlfcn.c": {
+    "mtime": 1783082839.8295214,
+    "ast_hash": "4cf8ec64ed7e85a7a6dc29391806bbec",
+    "semantic_hash": "4cf8ec64ed7e85a7a6dc29391806bbec"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/driver_helper/fake_dlfcn.h": {
+    "mtime": 1783082839.8305216,
+    "ast_hash": "d929c7a0434e816a6632bb2145240f74",
+    "semantic_hash": "d929c7a0434e816a6632bb2145240f74"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/driver_helper/func_locator.c": {
+    "mtime": 1783082839.8305216,
+    "ast_hash": "c2105b9ef1199700afc7454addac9eac",
+    "semantic_hash": "c2105b9ef1199700afc7454addac9eac"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/driver_helper/hook.c": {
+    "mtime": 1783082839.8315215,
+    "ast_hash": "ad1e9ab17ba605f67b853d29e5e7a437",
+    "semantic_hash": "ad1e9ab17ba605f67b853d29e5e7a437"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/driver_helper/nsbypass.c": {
+    "mtime": 1783082839.8315215,
+    "ast_hash": "3516b05d9fd6ee5ef9cb56ff3d1d035d",
+    "semantic_hash": "3516b05d9fd6ee5ef9cb56ff3d1d035d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/driver_helper/nsbypass.h": {
+    "mtime": 1783082839.8325214,
+    "ast_hash": "9f29c73f061261870e13e8ed3c536162",
+    "semantic_hash": "9f29c73f061261870e13e8ed3c536162"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/elf_defs.h": {
+    "mtime": 1783082839.8325214,
+    "ast_hash": "4a1de51f7ac7ee85fdf4d78d0e0955d1",
+    "semantic_hash": "4a1de51f7ac7ee85fdf4d78d0e0955d1"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/jre_launcher/abort_wait.c": {
+    "mtime": 1783082839.8335214,
+    "ast_hash": "9c3e825010567f48237e95303dff628b",
+    "semantic_hash": "9c3e825010567f48237e95303dff628b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/jre_launcher/elf_hinter.c": {
+    "mtime": 1783082839.8345215,
+    "ast_hash": "255b9efcf504c09023f440fce6f312c5",
+    "semantic_hash": "255b9efcf504c09023f440fce6f312c5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/jre_launcher/elf_hinter.h": {
+    "mtime": 1783082839.8345215,
+    "ast_hash": "1ed766b23ce41c8e54c5eed0a8887d6c",
+    "semantic_hash": "1ed766b23ce41c8e54c5eed0a8887d6c"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/jre_launcher/jre_launcher.c": {
+    "mtime": 1783082839.8345215,
+    "ast_hash": "295a162ce3164c623dd9d5a656c66eef",
+    "semantic_hash": "295a162ce3164c623dd9d5a656c66eef"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/jre_launcher/load_stages.h": {
+    "mtime": 1783082839.8365214,
+    "ast_hash": "d23a182f362e35f517960f52ae662404",
+    "semantic_hash": "d23a182f362e35f517960f52ae662404"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/jre_launcher/native_library_hook.c": {
+    "mtime": 1783082839.8365214,
+    "ast_hash": "d42b0b8ede40fe463d4bf9b1564e933f",
+    "semantic_hash": "d42b0b8ede40fe463d4bf9b1564e933f"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/jvm_hooks/emui_iterator_fix_hook.c": {
+    "mtime": 1783082839.8365214,
+    "ast_hash": "02f3589a4893f3c66a0b4ff7e95cee09",
+    "semantic_hash": "02f3589a4893f3c66a0b4ff7e95cee09"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/jvm_hooks/java_exec_hooks.c": {
+    "mtime": 1783082839.8375216,
+    "ast_hash": "a22c33f7e83f11f263bb196ecb35c2da",
+    "semantic_hash": "a22c33f7e83f11f263bb196ecb35c2da"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/jvm_hooks/jvm_hooks.h": {
+    "mtime": 1783082839.8375216,
+    "ast_hash": "85344f800e9cfbca6ea23a890f6840f8",
+    "semantic_hash": "85344f800e9cfbca6ea23a890f6840f8"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/jvm_hooks/lwjgl_dlopen_hook.c": {
+    "mtime": 1783082839.8385215,
+    "ast_hash": "e426b1dfa8d5d4e20a9ecf4ee7421741",
+    "semantic_hash": "e426b1dfa8d5d4e20a9ecf4ee7421741"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/log.h": {
+    "mtime": 1783082839.8385215,
+    "ast_hash": "32f727f4875763576c18def86dffcb5d",
+    "semantic_hash": "32f727f4875763576c18def86dffcb5d"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/minibridge.c": {
+    "mtime": 1783082839.8385215,
+    "ast_hash": "5f305a9e2c91a1d33f5d360289cb13ab",
+    "semantic_hash": "5f305a9e2c91a1d33f5d360289cb13ab"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/native_hooks/chmod_hook.c": {
+    "mtime": 1783082839.8395214,
+    "ast_hash": "4f115ba138c4e7a8f1e76717bfded4b7",
+    "semantic_hash": "4f115ba138c4e7a8f1e76717bfded4b7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/native_hooks/exit_hook.c": {
+    "mtime": 1783082839.8395214,
+    "ast_hash": "e2c8c68d0fc86d4a9bf5a3dc90416bc7",
+    "semantic_hash": "e2c8c68d0fc86d4a9bf5a3dc90416bc7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/native_hooks/native_hooks.h": {
+    "mtime": 1783082839.8395214,
+    "ast_hash": "85c8f7f05c8b68bc67e36a04a38e9445",
+    "semantic_hash": "85c8f7f05c8b68bc67e36a04a38e9445"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/pojavexec.h": {
+    "mtime": 1783082839.8405216,
+    "ast_hash": "8a732f40224bfdf53a19530d7df19796",
+    "semantic_hash": "8a732f40224bfdf53a19530d7df19796"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/stdio_is.c": {
+    "mtime": 1783082839.8405216,
+    "ast_hash": "c366b98e6c8a2d2ec171e114466aa8ed",
+    "semantic_hash": "c366b98e6c8a2d2ec171e114466aa8ed"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/stdio_is.h": {
+    "mtime": 1783082839.8415215,
+    "ast_hash": "0ab51f12c78307d9e105a1eca95a38c9",
+    "semantic_hash": "0ab51f12c78307d9e105a1eca95a38c9"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/utils.c": {
+    "mtime": 1783082839.8425214,
+    "ast_hash": "a7092766f8d9230743a6bccc088514e9",
+    "semantic_hash": "a7092766f8d9230743a6bccc088514e9"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/utils.h": {
+    "mtime": 1783082839.8445215,
+    "ast_hash": "6be95f34050946591ab67943538e8909",
+    "semantic_hash": "6be95f34050946591ab67943538e8909"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/vulkan_loader.c": {
+    "mtime": 1783082839.8445215,
+    "ast_hash": "79ba7bb75d9cb0fba229e0d866874655",
+    "semantic_hash": "79ba7bb75d9cb0fba229e0d866874655"
+  },
+  "CraftyLauncher/build.gradle": {
+    "mtime": 1783082840.1815214,
+    "ast_hash": "68b329da9893e34099c7d8ad5cb9c940",
+    "semantic_hash": "68b329da9893e34099c7d8ad5cb9c940"
+  },
+  "CraftyLauncher/forge_installer/build.gradle": {
+    "mtime": 1783082840.1855214,
+    "ast_hash": "3ec1ba05b92681d223f90faf6df63ac2",
+    "semantic_hash": "3ec1ba05b92681d223f90faf6df63ac2"
+  },
+  "CraftyLauncher/forge_installer/src/main/java/git/artdeell/installer_agent/Agent.java": {
+    "mtime": 1783082840.1895216,
+    "ast_hash": "65992e833ce1d87e276b59de5d03023a",
+    "semantic_hash": "65992e833ce1d87e276b59de5d03023a"
+  },
+  "CraftyLauncher/forge_installer/src/main/java/git/artdeell/installer_agent/ComponentFilter.java": {
+    "mtime": 1783082840.1905215,
+    "ast_hash": "7ac94f0b5c3d0ff11f18db929cdec9dc",
+    "semantic_hash": "7ac94f0b5c3d0ff11f18db929cdec9dc"
+  },
+  "CraftyLauncher/forge_installer/src/main/java/git/artdeell/installer_agent/ComponentTimeoutTask.java": {
+    "mtime": 1783082840.1905215,
+    "ast_hash": "c25efcbc6b10f02900969a1298808cfa",
+    "semantic_hash": "c25efcbc6b10f02900969a1298808cfa"
+  },
+  "CraftyLauncher/forge_installer/src/main/java/git/artdeell/installer_agent/DialogFilter.java": {
+    "mtime": 1783082840.1905215,
+    "ast_hash": "fa321f45dde286648d978143f09ebb4a",
+    "semantic_hash": "fa321f45dde286648d978143f09ebb4a"
+  },
+  "CraftyLauncher/forge_installer/src/main/java/git/artdeell/installer_agent/MainWindowFilter.java": {
+    "mtime": 1783082840.1915214,
+    "ast_hash": "957c0b12e184fa363c9570407c0008ea",
+    "semantic_hash": "957c0b12e184fa363c9570407c0008ea"
+  },
+  "CraftyLauncher/gradle/prefab_bypass.gradle": {
+    "mtime": 1783082840.1925216,
+    "ast_hash": "9eb18da2fb3aab24da3903394eaed31e",
+    "semantic_hash": "9eb18da2fb3aab24da3903394eaed31e"
+  },
+  "CraftyLauncher/gradlew": {
+    "mtime": 1783082840.1935215,
+    "ast_hash": "1db6d150e9a9442ca929c1fa8b2fd25e",
+    "semantic_hash": "1db6d150e9a9442ca929c1fa8b2fd25e"
+  },
+  "CraftyLauncher/scripts/languagelist_updater.sh": {
+    "mtime": 1783082840.1955214,
+    "ast_hash": "9d58820186767d3edaa6f92c81be95b8",
+    "semantic_hash": "9d58820186767d3edaa6f92c81be95b8"
+  },
+  "CraftyLauncher/scripts/patch_vulkanmod.sh": {
+    "mtime": 1783082840.1955214,
+    "ast_hash": "950cbda7792556437b4463c2f31e96cb",
+    "semantic_hash": "950cbda7792556437b4463c2f31e96cb"
+  },
+  "CraftyLauncher/settings.gradle": {
+    "mtime": 1783082840.1965215,
+    "ast_hash": "a47d6adea76c4e38c72a586020502591",
+    "semantic_hash": "a47d6adea76c4e38c72a586020502591"
+  },
+  "CraftyLauncher/.github/FUNDING.yml": {
+    "mtime": 1783082838.5745215,
+    "ast_hash": "aafb1c96ee81fa2c170a9be0243daf62",
+    "semantic_hash": "aafb1c96ee81fa2c170a9be0243daf62"
+  },
+  "CraftyLauncher/.github/ISSUE_TEMPLATE/bug_report.yml": {
+    "mtime": 1783082838.5755215,
+    "ast_hash": "c7a0702c7beed210f3deb9721645b69f",
+    "semantic_hash": "c7a0702c7beed210f3deb9721645b69f"
+  },
+  "CraftyLauncher/.github/ISSUE_TEMPLATE/config.yml": {
+    "mtime": 1783082838.5755215,
+    "ast_hash": "74c7aebcc7755d1241890df4fd87c662",
+    "semantic_hash": "74c7aebcc7755d1241890df4fd87c662"
+  },
+  "CraftyLauncher/.github/ISSUE_TEMPLATE/feature_request.yml": {
+    "mtime": 1783082838.5765214,
+    "ast_hash": "a6325feb1ebd55100a32200bdb7ccc2c",
+    "semantic_hash": "a6325feb1ebd55100a32200bdb7ccc2c"
+  },
+  "CraftyLauncher/.github/stale.yml": {
+    "mtime": 1783082838.5765214,
+    "ast_hash": "8a23f2650ed8e2d9075758eb24ca5bd9",
+    "semantic_hash": "8a23f2650ed8e2d9075758eb24ca5bd9"
+  },
+  "CraftyLauncher/.github/workflows/android.yml": {
+    "mtime": 1783082838.5765214,
+    "ast_hash": "4cc630ede9c272097328c80756989be4",
+    "semantic_hash": "4cc630ede9c272097328c80756989be4"
+  },
+  "CraftyLauncher/GPLAY_PRIVACY_POLICY.md": {
+    "mtime": 1783082838.5785215,
+    "ast_hash": "5e14635f8c927bb6c8d2620fe83d9804",
+    "semantic_hash": "5e14635f8c927bb6c8d2620fe83d9804"
+  },
+  "CraftyLauncher/PRIVACY_POLICY_ru.md": {
+    "mtime": 1783082838.5795214,
+    "ast_hash": "96b38316ac994a1d7b2348f7355eaf51",
+    "semantic_hash": "96b38316ac994a1d7b2348f7355eaf51"
+  },
+  "CraftyLauncher/README.md": {
+    "mtime": 1783082838.5805216,
+    "ast_hash": "4a1c53ff9b5680502c0964a0f04df8a5",
+    "semantic_hash": "4a1c53ff9b5680502c0964a0f04df8a5"
+  },
+  "CraftyLauncher/README_RU.md": {
+    "mtime": 1783082838.5815215,
+    "ast_hash": "34b8f2a0be865bd61cac605993bc78e4",
+    "semantic_hash": "34b8f2a0be865bd61cac605993bc78e4"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/assets/about_en.txt": {
+    "mtime": 1783082839.5665214,
+    "ast_hash": "26dd0725bdf1a74c3d692db962b1ed0c",
+    "semantic_hash": "26dd0725bdf1a74c3d692db962b1ed0c"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/assets/font/LICENSE_OFL.txt": {
+    "mtime": 1783082839.5845215,
+    "ast_hash": "55719faa0112708e946b820b24b14097",
+    "semantic_hash": "55719faa0112708e946b820b24b14097"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/assets/language_list.txt": {
+    "mtime": 1783082839.5855215,
+    "ast_hash": "8a23818edf6fe2b6da90b090956f85e8",
+    "semantic_hash": "8a23818edf6fe2b6da90b090956f85e8"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/assets/options.txt": {
+    "mtime": 1783082839.5885215,
+    "ast_hash": "a44f391a36d6b5ea963073c33a740d20",
+    "semantic_hash": "a44f391a36d6b5ea963073c33a740d20"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/jni/CMakeLists.txt": {
+    "mtime": 1783082839.8275216,
+    "ast_hash": "0bb9f90457b6d231e1fabbdd1c5ffa95",
+    "semantic_hash": "0bb9f90457b6d231e1fabbdd1c5ffa95"
+  },
+  "CraftyLauncher/crowdin.yml": {
+    "mtime": 1783082840.1825216,
+    "ast_hash": "ef8a4037ed5d59bc603f3e3df4340284",
+    "semantic_hash": "ef8a4037ed5d59bc603f3e3df4340284"
+  },
+  "CraftyLauncher/dataremoval.md": {
+    "mtime": 1783082840.1835215,
+    "ast_hash": "dfb64e2445107185e710d5fbc927409e",
+    "semantic_hash": "dfb64e2445107185e710d5fbc927409e"
+  },
+  "README.md": {
+    "mtime": 1783015645.2415745,
+    "ast_hash": "b617ea8f54d98c447bad12c019b66be6",
+    "semantic_hash": "b617ea8f54d98c447bad12c019b66be6"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/assets/pojavlauncher.png": {
+    "mtime": 1783082839.5915215,
+    "ast_hash": "fac1120c72fb80f488ca8f7fedf95468",
+    "semantic_hash": "fac1120c72fb80f488ca8f7fedf95468"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/ic_launcher-playstore.png": {
+    "mtime": 1783082839.5955215,
+    "ast_hash": "2d728e0ffa29c3f9884fc805a4b9cd15",
+    "semantic_hash": "2d728e0ffa29c3f9884fc805a4b9cd15"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable-hdpi/notif_icon.png": {
+    "mtime": 1783082839.9595215,
+    "ast_hash": "1dd82818e779bec7b7086dcfcdc155e5",
+    "semantic_hash": "1dd82818e779bec7b7086dcfcdc155e5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable-mdpi/notif_icon.png": {
+    "mtime": 1783082839.9605215,
+    "ast_hash": "b5320578f106219e4be38b13857c9319",
+    "semantic_hash": "b5320578f106219e4be38b13857c9319"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable-xhdpi/notif_icon.png": {
+    "mtime": 1783082839.9635215,
+    "ast_hash": "5b0a1e03aefacc6a5bbf100a1e3d33e7",
+    "semantic_hash": "5b0a1e03aefacc6a5bbf100a1e3d33e7"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable-xxhdpi/notif_icon.png": {
+    "mtime": 1783082839.9635215,
+    "ast_hash": "a5f9ff83e16f8c5a27cd531b588d6a51",
+    "semantic_hash": "a5f9ff83e16f8c5a27cd531b588d6a51"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable-xxxhdpi/notif_icon.png": {
+    "mtime": 1783082839.9645214,
+    "ast_hash": "6cf3a7f1855cb40a4e4122cbbe214be6",
+    "semantic_hash": "6cf3a7f1855cb40a4e4122cbbe214be6"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/control_side_action_window.9.png": {
+    "mtime": 1783082839.9685214,
+    "ast_hash": "2af4b55f73ea9b78b82d82d434651adb",
+    "semantic_hash": "2af4b55f73ea9b78b82d82d434651adb"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/ic_curseforge.png": {
+    "mtime": 1783082839.9705215,
+    "ast_hash": "d05d9e773f4cd9e97485364d39e3891e",
+    "semantic_hash": "d05d9e773f4cd9e97485364d39e3891e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/ic_fabric.webp": {
+    "mtime": 1783082839.9715214,
+    "ast_hash": "5d96f878100526b9fb2e8efc3f67c28a",
+    "semantic_hash": "5d96f878100526b9fb2e8efc3f67c28a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/ic_forge.webp": {
+    "mtime": 1783082839.9725215,
+    "ast_hash": "70d68c411247e3c1a841a3eabece0857",
+    "semantic_hash": "70d68c411247e3c1a841a3eabece0857"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/ic_gamepad_pointer.png": {
+    "mtime": 1783082839.9725215,
+    "ast_hash": "712adf710af93993ab51d9b68f757e34",
+    "semantic_hash": "712adf710af93993ab51d9b68f757e34"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/ic_modrinth.png": {
+    "mtime": 1783082839.9735215,
+    "ast_hash": "2ccef55a86dfa6d1e79fdce0e3f10180",
+    "semantic_hash": "2ccef55a86dfa6d1e79fdce0e3f10180"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/ic_mojo_full.webp": {
+    "mtime": 1783082839.9745214,
+    "ast_hash": "d70714d1edc184c46893f46fd3635955",
+    "semantic_hash": "d70714d1edc184c46893f46fd3635955"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/ic_mouse_pointer.png": {
+    "mtime": 1783082839.9745214,
+    "ast_hash": "1afb5f888a345f33b5eb070b3961754a",
+    "semantic_hash": "1afb5f888a345f33b5eb070b3961754a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/ic_neoforge.webp": {
+    "mtime": 1783082839.9745214,
+    "ast_hash": "c797acfab6d25f5bd262ba6eebaea8a3",
+    "semantic_hash": "c797acfab6d25f5bd262ba6eebaea8a3"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/ic_quilt.webp": {
+    "mtime": 1783082839.9985216,
+    "ast_hash": "e636b7a0ed475b5e89a671a477482a50",
+    "semantic_hash": "e636b7a0ed475b5e89a671a477482a50"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/ic_setting_sign_in_background.webp": {
+    "mtime": 1783082839.9985216,
+    "ast_hash": "d8ac14a9243719905c2fe932ee46f31c",
+    "semantic_hash": "d8ac14a9243719905c2fe932ee46f31c"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/mine_button_focused.9.png": {
+    "mtime": 1783082840.0025215,
+    "ast_hash": "122ae3ba7e10fab027882f739bb04648",
+    "semantic_hash": "122ae3ba7e10fab027882f739bb04648"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/mine_button_unfocused.9.png": {
+    "mtime": 1783082840.0025215,
+    "ast_hash": "9ca0c38f4bd80bee49bdb71d70de2c44",
+    "semantic_hash": "9ca0c38f4bd80bee49bdb71d70de2c44"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/spinner_arrow.png": {
+    "mtime": 1783082840.0035214,
+    "ast_hash": "4631d19e24cc1e13d87f0111ac39260b",
+    "semantic_hash": "4631d19e24cc1e13d87f0111ac39260b"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/drawable/spinner_arrow_right.png": {
+    "mtime": 1783082840.0065215,
+    "ast_hash": "72a9dd450fcd3e6ab550b99025c33b28",
+    "semantic_hash": "72a9dd450fcd3e6ab550b99025c33b28"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-hdpi/ic_launcher.webp": {
+    "mtime": 1783082840.0685215,
+    "ast_hash": "f857d95ed8d03d7a6a27a081055f0297",
+    "semantic_hash": "f857d95ed8d03d7a6a27a081055f0297"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-hdpi/ic_launcher_foreground.webp": {
+    "mtime": 1783082840.0695214,
+    "ast_hash": "88a848b38e89f4ecdbcd85ff18eba161",
+    "semantic_hash": "88a848b38e89f4ecdbcd85ff18eba161"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-hdpi/ic_launcher_round.webp": {
+    "mtime": 1783082840.0695214,
+    "ast_hash": "4a5376d59ebf9071b81ed6e828319af5",
+    "semantic_hash": "4a5376d59ebf9071b81ed6e828319af5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-mdpi/ic_launcher.webp": {
+    "mtime": 1783082840.0705214,
+    "ast_hash": "0e8f27c4d8c40c3f4668b2fc389f9e30",
+    "semantic_hash": "0e8f27c4d8c40c3f4668b2fc389f9e30"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-mdpi/ic_launcher_foreground.webp": {
+    "mtime": 1783082840.0715215,
+    "ast_hash": "4b462b5a421f7a9a301447456ec7be96",
+    "semantic_hash": "4b462b5a421f7a9a301447456ec7be96"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-mdpi/ic_launcher_round.webp": {
+    "mtime": 1783082840.0725214,
+    "ast_hash": "397d5bcc51c373e386b8b756d4d1248a",
+    "semantic_hash": "397d5bcc51c373e386b8b756d4d1248a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-xhdpi/ic_launcher.webp": {
+    "mtime": 1783082840.0735214,
+    "ast_hash": "ab7d6c0eafcb89f029ae02f72d8c0f6e",
+    "semantic_hash": "ab7d6c0eafcb89f029ae02f72d8c0f6e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-xhdpi/ic_launcher_foreground.webp": {
+    "mtime": 1783082840.0745215,
+    "ast_hash": "f523c5045b8a2fdb94d4bb01e31d1059",
+    "semantic_hash": "f523c5045b8a2fdb94d4bb01e31d1059"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-xhdpi/ic_launcher_round.webp": {
+    "mtime": 1783082840.0745215,
+    "ast_hash": "e81959401beb9789116b9bbb0c9a1248",
+    "semantic_hash": "e81959401beb9789116b9bbb0c9a1248"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-xxhdpi/ic_launcher.webp": {
+    "mtime": 1783082840.0755215,
+    "ast_hash": "acd8a7846ae399ca1b52b9e93204640a",
+    "semantic_hash": "acd8a7846ae399ca1b52b9e93204640a"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.webp": {
+    "mtime": 1783082840.0765214,
+    "ast_hash": "aadac6ba20c99192634bd80a68b6598e",
+    "semantic_hash": "aadac6ba20c99192634bd80a68b6598e"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp": {
+    "mtime": 1783082840.0775216,
+    "ast_hash": "585feef02fb10a929ae57e73ac32b26c",
+    "semantic_hash": "585feef02fb10a929ae57e73ac32b26c"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-xxxhdpi/ic_launcher.webp": {
+    "mtime": 1783082840.0785215,
+    "ast_hash": "b62e814384736f9dfbceeeea7d7eb5fb",
+    "semantic_hash": "b62e814384736f9dfbceeeea7d7eb5fb"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp": {
+    "mtime": 1783082840.0805216,
+    "ast_hash": "d0a73d5b5b40ef718b838b0c435f96b5",
+    "semantic_hash": "d0a73d5b5b40ef718b838b0c435f96b5"
+  },
+  "CraftyLauncher/app_pojavlauncher/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp": {
+    "mtime": 1783082840.0805216,
+    "ast_hash": "21fb1415e3ecbf548ed3746395eaaa86",
+    "semantic_hash": "21fb1415e3ecbf548ed3746395eaaa86"
+  }
+}

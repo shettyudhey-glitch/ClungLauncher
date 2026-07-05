@@ -1,0 +1,28 @@
+pluginManagement {
+    plugins {
+        id 'org.jetbrains.kotlin.jvm' version '2.0.21'
+        id 'org.jetbrains.kotlin.plugin.serialization' version '2.0.21'
+        id 'org.jetbrains.kotlin.android' version '2.0.21'
+        id 'org.jetbrains.kotlin.plugin.compose' version '2.0.21'
+    }
+    repositories {
+        gradlePluginPortal()
+        google()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" }
+    }
+}
+
+rootProject.name='PojavLauncher'
+include ':app_pojavlauncher'
+
+include ':forge_installer'
+include ':glfw:android-gradle'
+include ':Backend'

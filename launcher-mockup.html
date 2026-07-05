@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClungLauncher Mockup</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+  body { font-family:'Inter',sans-serif; background:#0D0D0D; color:#E8E8E8; overflow:hidden; height:100vh; }
+
+  /* ── Layout ───────────────────────────────────────────── */
+  .app { display:flex; height:100vh; gap:4px; }
+
+  /* ── Left Nav Rail ────────────────────────────────────── */
+  .nav-rail { width:60px; display:flex; flex-direction:column; align-items:center; padding:16px 0; gap:4px; }
+  .nav-item {
+    width:44px; height:44px; border-radius:12px; display:flex; align-items:center; justify-content:center;
+    cursor:pointer; transition:all .2s ease; position:relative; color:#777;
+  }
+  .nav-item:hover { transform:scale(1.1); color:#aaa; }
+  .nav-item.active { background:rgba(255,0,51,.12); color:#FF0033; }
+  .nav-item.active::before {
+    content:''; position:absolute; left:0; top:50%; transform:translateY(-50%);
+    width:3px; height:20px; background:#FF0033; border-radius:0 3px 3px 0;
+    box-shadow:0 0 8px #FF0033, 0 0 16px rgba(255,0,51,.3);
+  }
+  .nav-item svg { width:22px; height:22px; }
+
+  /* ── Center Panel ─────────────────────────────────────── */
+  .center { flex:1; display:flex; flex-direction:column; padding:12px 0; min-width:0; }
+
+  /* Search bar */
+  .search-bar {
+    display:flex; align-items:center; gap:10px;
+    height:44px; border-radius:22px; padding:0 16px;
+    background:rgba(30,30,30,.6); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.06); margin:0 12px 12px;
+  }
+  .search-bar svg { width:18px; height:18px; color:#777; flex-shrink:0; }
+  .search-bar input {
+    flex:1; background:transparent; border:none; outline:none; color:#E8E8E8;
+    font-size:13px; font-family:inherit;
+  }
+  .search-bar input::placeholder { color:#777; }
+  .search-bar .filter-btn { background:none; border:none; color:#777; cursor:pointer; padding:4px; border-radius:8px; }
+  .search-bar .filter-btn:hover { color:#aaa; }
+
+  /* Tabs */
+  .tab-row {
+    display:flex; gap:0; border-bottom:1px solid rgba(255,255,255,.06); margin:0 8px; padding-bottom:0;
+  }
+  .tab {
+    flex:1; text-align:center; padding:10px 0 12px; font-size:13px; font-weight:500;
+    color:#777; cursor:pointer; position:relative; transition:color .2s;
+  }
+  .tab:hover { color:#aaa; }
+  .tab.active { color:#FF0033; font-weight:600; }
+  .tab.active::after {
+    content:''; position:absolute; bottom:0; left:20%; right:20%; height:2px;
+    background:#FF0033; border-radius:2px 2px 0 0;
+    box-shadow:0 0 6px #FF0033;
+  }
+
+  /* Grid */
+  .grid {
+    flex:1; display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr));
+    gap:8px; padding:8px; overflow-y:auto; scrollbar-width:thin; scrollbar-color:#333 transparent;
+  }
+  .card {
+    border-radius:14px; padding:12px;
+    background:rgba(30,30,30,.5); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+    border:1px solid rgba(255,255,255,.06); transition:all .25s ease;
+  }
+  .card:hover {
+    border-color:rgba(255,0,51,.15);
+    box-shadow:0 0 12px rgba(255,0,51,.08), inset 0 0 20px rgba(255,0,51,.03);
+    transform:translateY(-2px);
+  }
+  .card-thumb {
+    width:100%; height:90px; border-radius:10px; margin-bottom:8px;
+    background:#1a1a1a; display:flex; align-items:center; justify-content:center;
+    font-size:28px; font-weight:700; color:rgba(255,0,51,.3);
+  }
+  .card-title { font-size:14px; font-weight:600; color:#E8E8E8; margin-bottom:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .card-desc { font-size:11px; color:#999; line-height:1.4; margin-bottom:8px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .card-footer { display:flex; justify-content:space-between; align-items:center; }
+  .card-dl { display:flex; align-items:center; gap:4px; font-size:10px; color:#777; }
+  .card-dl svg { width:12px; height:12px; }
+  .install-btn {
+    height:28px; padding:0 14px; border-radius:14px; border:none;
+    background:#FF0033; color:#fff; font-size:11px; font-weight:600; cursor:pointer;
+    transition:all .2s; font-family:inherit;
+  }
+  .install-btn:hover { background:#cc0029; box-shadow:0 0 10px rgba(255,0,51,.3); }
+
+  /* ── Right Profile Panel ──────────────────────────────── */
+  .profile-panel {
+    width:260px; border-radius:14px; padding:12px;
+    background:rgba(30,30,30,.5); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+    border:1px solid rgba(255,255,255,.06);
+    display:flex; flex-direction:column; justify-content:space-between; align-self:stretch;
+  }
+  .avatar-section { text-align:center; padding-top:8px; }
+  .avatar {
+    width:72px; height:72px; border-radius:50%; margin:0 auto 8px;
+    background:#1a1a1a; border:1px solid rgba(255,0,51,.25);
+    display:flex; align-items:center; justify-content:center;
+    cursor:pointer; transition:all .3s; position:relative;
+  }
+  .avatar:hover {
+    border-color:rgba(255,0,51,.5);
+    box-shadow:0 0 16px rgba(255,0,51,.15);
+  }
+  .avatar svg { width:36px; height:36px; color:#999; }
+  .username { font-size:13px; font-weight:600; margin-bottom:2px; }
+  .badge {
+    display:inline-block; font-size:10px; color:#777;
+    background:rgba(255,255,255,.06); border-radius:8px; padding:2px 10px;
+  }
+
+  /* Version selector */
+  .version-selector { margin-top:12px; }
+  .version-btn {
+    width:100%; display:flex; align-items:center; justify-content:space-between;
+    height:36px; border-radius:12px; padding:0 12px;
+    background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.08);
+    color:#E8E8E8; font-size:13px; cursor:pointer; font-family:inherit; transition:all .2s;
+  }
+  .version-btn:hover { border-color:rgba(255,0,51,.2); }
+
+  /* Launch button */
+  .launch-btn {
+    width:100%; height:48px; border-radius:14px; border:2px solid #FF0033;
+    background:transparent; color:#FF0033; font-size:15px; font-weight:700;
+    cursor:pointer; font-family:inherit; transition:all .25s; letter-spacing:.5px;
+    position:relative; overflow:hidden;
+  }
+  .launch-btn:hover:not(.downloading) {
+    background:rgba(255,0,51,.1);
+    box-shadow:0 0 20px rgba(255,0,51,.2), inset 0 0 20px rgba(255,0,51,.05);
+  }
+  .launch-btn .progress-fill {
+    position:absolute; left:0; top:0; height:100%; width:0;
+    background:rgba(255,0,51,.15); border-radius:12px; transition:width .05s linear;
+  }
+  .launch-btn.downloading {
+    border-color:rgba(255,0,51,.5); color:#FF0033;
+    box-shadow:0 0 16px rgba(255,0,51,.15);
+  }
+
+  /* ── Skin Dialog ──────────────────────────────────────── */
+  .dialog-overlay {
+    display:none; position:fixed; inset:0; background:rgba(0,0,0,.6); z-index:100;
+    align-items:center; justify-content:center; backdrop-filter:blur(4px);
+  }
+  .dialog-overlay.visible { display:flex; }
+  .dialog {
+    width:55%; max-width:600px; border-radius:16px; padding:24px;
+    background:rgba(30,30,30,.85); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+    border:1px solid rgba(255,255,255,.08);
+    animation:dialogIn .25s ease;
+  }
+  @keyframes dialogIn { from { opacity:0; transform:scale(.95); } to { opacity:1; transform:scale(1); } }
+  .dialog-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+  .dialog-header h3 { font-size:16px; font-weight:700; }
+  .dialog-close { background:none; border:none; color:#777; cursor:pointer; font-size:20px; padding:4px; }
+  .dialog-close:hover { color:#aaa; }
+  .dialog-avatar {
+    width:96px; height:96px; border-radius:50%; margin:0 auto 8px;
+    background:#1a1a1a; border:1px solid rgba(255,0,51,.3);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 0 12px rgba(255,0,51,.1);
+  }
+  .dialog-avatar svg { width:48px; height:48px; color:rgba(255,0,51,.4); }
+  .dialog-skin-status { text-align:center; font-size:12px; color:#999; margin-bottom:20px; }
+  .dialog-skin-status.loaded { color:#FF0033; }
+  .dialog-canvas {
+    width:70%; margin:0 auto 20px; height:120px; border-radius:12px;
+    background:#1a1a1a; border:1px solid rgba(255,255,255,.06);
+    display:flex; align-items:center; justify-content:center; gap:16px;
+  }
+  .skin-block { text-align:center; }
+  .skin-block .preview {
+    width:40px; height:56px; border-radius:4px; background:rgba(51,51,51,.7);
+    border:1px solid rgba(255,255,255,.06); display:flex; align-items:center; justify-content:center;
+  }
+  .skin-block .preview .inner { width:16px; height:20px; border-radius:2px; background:rgba(255,0,51,.12); }
+  .skin-block .label { font-size:9px; color:#777; margin-top:4px; }
+  .dialog-upload {
+    width:70%; margin:0 auto 8px; height:42px; border-radius:12px;
+    border:1px solid rgba(255,0,51,.25); background:transparent;
+    color:#FF0033; font-size:13px; font-weight:500; cursor:pointer;
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    font-family:inherit; transition:all .2s;
+  }
+  .dialog-upload:hover {
+    border-color:#FF0033;
+    box-shadow:0 0 12px rgba(255,0,51,.15);
+  }
+  .dialog-upload svg { width:18px; height:18px; }
+  .dialog-hint { text-align:center; font-size:10px; color:#777; margin-bottom:16px; }
+  .dialog-done {
+    width:50%; margin:0 auto; height:36px; border:none;
+    background:transparent; color:#E8E8E8; font-size:13px; font-weight:600;
+    cursor:pointer; font-family:inherit;
+  }
+  .dialog-done:hover { color:#FF0033; }
+  .dialog-divider { height:1px; background:rgba(255,255,255,.06); margin:16px 0; }
+  .cape-preview {
+    width:70%; margin:0 auto 20px; height:100px; border-radius:12px;
+    background:#1a1a1a; border:1px solid rgba(255,255,255,.06);
+    display:flex; align-items:center; justify-content:center; gap:20px;
+  }
+  .cape-block { text-align:center; }
+  .cape-block .preview {
+    width:60px; height:80px; border-radius:6px; background:rgba(51,51,51,.7);
+    border:1px solid rgba(255,255,255,.06); display:flex; align-items:center; justify-content:center;
+    position:relative;
+  }
+  .cape-block .preview::before {
+    content:''; position:absolute; top:8px; left:50%; transform:translateX(-50%);
+    width:24px; height:24px; border-radius:50%; background:rgba(255,0,51,.12);
+  }
+  .cape-block .preview .cape-shape {
+    width:36px; height:50px; border-radius:0 0 6px 6px;
+    background:rgba(255,0,51,.08); border:1px solid rgba(255,0,51,.15);
+  }
+  .cape-block .label { font-size:9px; color:#777; margin-top:4px; }
+  .section-label { font-size:12px; font-weight:600; color:#E8E8E8; margin-bottom:10px; text-align:center; }
+
+  /* Settings page */
+  .settings { padding:16px 24px; overflow-y:auto; height:100%; }
+  .settings h2 { font-size:18px; font-weight:700; margin-bottom:20px; }
+  .settings-group {
+    border-radius:14px; padding:16px; margin-bottom:12px;
+    background:rgba(30,30,30,.5); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+    border:1px solid rgba(255,255,255,.06);
+  }
+  .settings-group h3 { font-size:13px; font-weight:600; color:#FF0033; margin-bottom:12px; }
+  .setting-row {
+    display:flex; align-items:center; justify-content:space-between;
+    padding:10px 0; border-bottom:1px solid rgba(255,255,255,.04);
+  }
+  .setting-row:last-child { border-bottom:none; }
+  .setting-label { font-size:13px; color:#E8E8E8; }
+  .setting-desc { font-size:11px; color:#777; margin-top:2px; }
+  .setting-input {
+    width:120px; height:32px; border-radius:8px; padding:0 10px;
+    background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.08);
+    color:#E8E8E8; font-size:12px; font-family:inherit; outline:none; transition:all .2s;
+  }
+  .setting-input:focus { border-color:rgba(255,0,51,.3); }
+  .setting-input[type=range] {
+    width:120px; height:4px; -webkit-appearance:none; background:rgba(255,255,255,.1);
+    border:none; border-radius:2px; cursor:pointer;
+  }
+  .setting-input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance:none; width:14px; height:14px; border-radius:50%;
+    background:#FF0033; cursor:pointer; box-shadow:0 0 6px rgba(255,0,51,.3);
+  }
+  .toggle {
+    width:40px; height:22px; border-radius:11px; cursor:pointer;
+    background:rgba(255,255,255,.1); border:none; position:relative; transition:all .2s;
+  }
+  .toggle::after {
+    content:''; position:absolute; top:3px; left:3px;
+    width:16px; height:16px; border-radius:50%; background:#777; transition:all .2s;
+  }
+  .toggle.on { background:rgba(255,0,51,.3); }
+  .toggle.on::after { left:21px; background:#FF0033; box-shadow:0 0 6px rgba(255,0,51,.4); }
+</style>
+</head>
+<body>
+
+<div class="app">
+  <!-- ── Nav Rail ── -->
+  <nav class="nav-rail">
+    <div class="nav-item active" data-tab="home" title="Home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9"/><path d="M9 21V12h6v9"/></svg>
+    </div>
+    <div class="nav-item" data-tab="play" title="Play">
+      <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
+    </div>
+    <div class="nav-item" data-tab="modrinth" title="Modrinth Hub">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M2 8h20"/><circle cx="6" cy="14" r="2"/><circle cx="11" cy="14" r="2"/></svg>
+    </div>
+    <div class="nav-item" data-tab="skins" title="Skins & Capes">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+    </div>
+    <div class="nav-item" data-tab="logs" title="Logs">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 11h6"/></svg>
+    </div>
+    <div class="nav-item" data-tab="settings" title="Settings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+    </div>
+  </nav>
+
+  <!-- ── Center Content ── -->
+  <main class="center" id="centerContent"></main>
+
+  <!-- ── Profile Panel ── -->
+  <aside class="profile-panel">
+    <div>
+      <div class="avatar-section">
+        <div class="avatar" id="avatarBtn" title="Tap to customize skin">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <div class="username">Steve</div>
+        <span class="badge">Offline</span>
+      </div>
+      <div class="version-selector">
+        <button class="version-btn" id="versionBtn">
+          <span>1.21.4</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,9 12,15 18,9"/></svg>
+        </button>
+      </div>
+    </div>
+    <button class="launch-btn" id="launchBtn"><span class="progress-fill" id="progressFill"></span><span id="launchText">LAUNCH GAME</span></button>
+  </aside>
+</div>
+
+<!-- ── Skin Dialog ── -->
+<div class="dialog-overlay" id="skinDialog">
+  <div class="dialog">
+    <div class="dialog-header">
+      <h3>Skin & Cape Customization</h3>
+      <button class="dialog-close" id="dialogClose">&times;</button>
+    </div>
+    <div style="text-align:center">
+      <div class="dialog-avatar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </div>
+      <div class="dialog-skin-status">Default Steve Skin</div>
+    </div>
+    <div class="dialog-canvas">
+      <div class="skin-block">
+        <div class="preview"><div class="inner"></div></div>
+        <div class="label">Front</div>
+      </div>
+      <div class="skin-block">
+        <div class="preview"><div class="inner"></div></div>
+        <div class="label">Back</div>
+      </div>
+      <div class="skin-block">
+        <div class="preview"><div class="inner"></div></div>
+        <div class="label">Left</div>
+      </div>
+      <div class="skin-block">
+        <div class="preview"><div class="inner"></div></div>
+        <div class="label">Right</div>
+      </div>
+    </div>
+    <button class="dialog-upload" id="uploadBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 12 15 15"/></svg>
+      Upload from Gallery
+    </button>
+    <div class="dialog-hint">Supports 64x32 and 64x64 PNG files</div>
+    <div class="dialog-divider"></div>
+    <div class="section-label">Cape</div>
+    <div class="cape-preview">
+      <div class="cape-block">
+        <div class="preview"><div class="cape-shape"></div></div>
+        <div class="label">Front</div>
+      </div>
+      <div class="cape-block">
+        <div class="preview"><div class="cape-shape"></div></div>
+        <div class="label">Back</div>
+      </div>
+    </div>
+    <button class="dialog-upload" id="capeUploadBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 12 15 15"/></svg>
+      Upload Cape
+    </button>
+    <div class="dialog-hint">Supports 22x17 PNG capes (Minecraft format)</div>
+    <button class="dialog-done" id="dialogDone">Done</button>
+  </div>
+</div>
+
+<script>
+// ── Nav switching ──
+document.querySelectorAll('.nav-item').forEach(item => {
+  item.addEventListener('click', () => {
+    document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+    item.classList.add('active');
+    renderContent(item.dataset.tab);
+  });
+});
+
+// ── Content templates ──
+const mods = [
+  {t:'Sodium',d:'Modern rendering engine',dl:'12.5M'},
+  {t:'Iris Shaders',d:'Sodium-compatible shader loader',dl:'8.2M'},
+  {t:'Create',d:'Automation & machinery mod',dl:'6.8M'},
+  {t:'JEI',d:'Item recipe viewer',dl:'15.1M'},
+  {t:'Lithium',d:'General-purpose optimization',dl:'5.4M'},
+  {t:'Phosphor',d:'Lighting engine optimization',dl:'3.2M'},
+  {t:'Continuity',d:'Connected textures support',dl:'1.9M'},
+  {t:'EMI',d:'Modern recipe viewer alternative',dl:'2.3M'},
+  {t:'WorldEdit',d:'In-game map editor',dl:'9.7M'},
+  {t:'OptiFine',d:'FPS boost & shader support',dl:'28.0M'},
+  {t:'Traveler\'s Backpack',d:'Portable storage on the go',dl:'1.1M'},
+  {t:'AppleSkin',d:'Food saturation HUD overlay',dl:'4.6M'},
+];
+
+const tabs = ['Mods','Modpacks','Resource Packs','Shaders'];
+
+function renderContent(tab) {
+  const c = document.getElementById('centerContent');
+  if (tab === 'modrinth') {
+    c.innerHTML = `
+      <div class="search-bar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" placeholder="Search Modrinth...">
+        <button class="filter-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/></svg></button>
+      </div>
+      <div class="tab-row">
+        ${tabs.map((t,i) => `<div class="tab${i===0?' active':''}" onclick="switchTab(this)">${t}</div>`).join('')}
+      </div>
+      <div class="grid">
+        ${mods.map(p => `
+          <div class="card">
+            <div class="card-thumb">${p.t[0]}</div>
+            <div class="card-title">${p.t}</div>
+            <div class="card-desc">${p.d}</div>
+            <div class="card-footer">
+              <div class="card-dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>${p.dl}</div>
+              <button class="install-btn">Install</button>
+            </div>
+          </div>
+        `).join('')}
+      </div>`;
+  } else if (tab === 'home' || tab === 'play') {
+    c.innerHTML = `
+      <div style="flex:1;display:flex;flex-direction:column;gap:8px;padding:0 12px;overflow-y:auto">
+        <div style="font-size:18px;font-weight:700;margin-bottom:8px">Welcome back</div>
+        ${['About','Control Layouts','Open Directory','Execute .jar','Share Logs'].map(m => `
+          <div class="card" style="padding:14px 16px;cursor:pointer">
+            <div class="card-title">${m}</div>
+          </div>
+        `).join('')}
+      </div>`;
+  } else if (tab === 'skins') {
+    c.innerHTML = `
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px">
+        <div class="dialog-avatar" style="width:120px;height:120px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:60px;height:60px;color:rgba(255,0,51,.4)"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <div style="font-size:13px;color:#999">Tap avatar to customize skin</div>
+      </div>`;
+  } else if (tab === 'settings') {
+    c.innerHTML = `
+      <div class="settings">
+        <h2>Settings</h2>
+        <div class="settings-group">
+          <h3>Runtime</h3>
+          <div class="setting-row">
+            <div><div class="setting-label">Min Memory (-Xms)</div><div class="setting-desc">Minimum JVM heap allocation</div></div>
+            <input type="text" class="setting-input" value="512 MB">
+          </div>
+          <div class="setting-row">
+            <div><div class="setting-label">Max Memory (-Xmx)</div><div class="setting-desc">Maximum JVM heap allocation</div></div>
+            <input type="text" class="setting-input" value="2048 MB">
+          </div>
+          <div class="setting-row">
+            <div><div class="setting-label">Java Path</div><div class="setting-desc">Path to JRE/JDK executable</div></div>
+            <input type="text" class="setting-input" value="jre/bin/java" style="width:140px">
+          </div>
+        </div>
+        <div class="settings-group">
+          <h3>Game</h3>
+          <div class="setting-row">
+            <div><div class="setting-label">Game Directory</div><div class="setting-desc">Where Minecraft files are stored</div></div>
+            <input type="text" class="setting-input" value="/storage/emulated/0/games/minecraft" style="width:180px">
+          </div>
+          <div class="setting-row">
+            <div><div class="setting-label">Close launcher on start</div><div class="setting-desc">Hide launcher when game launches</div></div>
+            <button class="toggle on" onclick="this.classList.toggle('on')"></button>
+          </div>
+          <div class="setting-row">
+            <div><div class="setting-label">Renderer</div><div class="setting-desc">OpenGL rendering backend</div></div>
+            <select class="setting-input" style="width:140px"><option>VirGL (OpenGL 3.0)</option><option>Zink (Vulkan)</option><option>ANGLE (GLES 3.1)</option></select>
+          </div>
+        </div>
+        <div class="settings-group">
+          <h3>Display</h3>
+          <div class="setting-row">
+            <div><div class="setting-label">Resolution</div><div class="setting-desc">Game rendering resolution scale</div></div>
+            <input type="range" class="setting-input" min="50" max="200" value="100" oninput="this.nextElementSibling.textContent=this.value+'%'">
+            <span style="font-size:12px;color:#999;width:40px;text-align:right">100%</span>
+          </div>
+          <div class="setting-row">
+            <div><div class="setting-label">Force fullscreen</div><div class="setting-desc">Override game fullscreen setting</div></div>
+            <button class="toggle" onclick="this.classList.toggle('on')"></button>
+          </div>
+        </div>
+        <div class="settings-group">
+          <h3>Controls</h3>
+          <div class="setting-row">
+            <div><div class="setting-label">Virtual mouse sensitivity</div><div class="setting-desc">Touch-to-mouse pointer speed</div></div>
+            <input type="range" class="setting-input" min="1" max="10" value="5" oninput="this.nextElementSibling.textContent=this.value">
+            <span style="font-size:12px;color:#999;width:20px;text-align:right">5</span>
+          </div>
+          <div class="setting-row">
+            <div><div class="setting-label">Show virtual controls</div><div class="setting-desc">On-screen D-pad and buttons</div></div>
+            <button class="toggle on" onclick="this.classList.toggle('on')"></button>
+          </div>
+          <div class="setting-row">
+            <div><div class="setting-label">Gamepad support</div><div class="setting-desc">Map physical gamepad to keyboard</div></div>
+            <button class="toggle on" onclick="this.classList.toggle('on')"></button>
+          </div>
+        </div>
+        <div class="settings-group">
+          <h3>Account</h3>
+          <div class="setting-row">
+            <div><div class="setting-label">Login Method</div><div class="setting-desc">Authentication provider</div></div>
+            <select class="setting-input" style="width:140px"><option>Offline</option><option>Microsoft</option><option>Custom Auth</option></select>
+          </div>
+          <div class="setting-row">
+            <div><div class="setting-label">Username</div><div class="setting-desc">Shown in-game</div></div>
+            <input type="text" class="setting-input" value="Steve" style="width:120px">
+          </div>
+        </div>
+      </div>`;
+  } else {
+    c.innerHTML = `<div style="flex:1;display:flex;align-items:center;justify-content:center;color:#777;font-size:14px">${tab.charAt(0).toUpperCase()+tab.slice(1)}</div>`;
+  }
+}
+
+function switchTab(el) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+}
+
+// ── Skin Dialog ──
+function openSkinDialog() { document.getElementById('skinDialog').classList.add('visible'); }
+function closeSkinDialog() { document.getElementById('skinDialog').classList.remove('visible'); }
+document.getElementById('avatarBtn').addEventListener('click', openSkinDialog);
+document.getElementById('dialogClose').addEventListener('click', closeSkinDialog);
+document.getElementById('dialogDone').addEventListener('click', closeSkinDialog);
+document.getElementById('skinDialog').addEventListener('click', e => { if (e.target === e.currentTarget) closeSkinDialog(); });
+
+// ── Launch button → download progress morph ──
+let downloading = false;
+document.getElementById('launchBtn').addEventListener('click', function() {
+  if (downloading) return;
+  downloading = true;
+  const fill = document.getElementById('progressFill');
+  const text = document.getElementById('launchText');
+  const btn = this;
+  btn.classList.add('downloading');
+  text.textContent = 'Downloading JRE...';
+  fill.style.width = '0%';
+  let progress = 0;
+  const iv = setInterval(() => {
+    progress += 0.5;
+    fill.style.width = progress + '%';
+    if (progress >= 100) {
+      clearInterval(iv);
+      text.textContent = 'LAUNCHING...';
+      setTimeout(() => {
+        text.textContent = 'LAUNCH GAME';
+        fill.style.width = '0%';
+        btn.classList.remove('downloading');
+        downloading = false;
+      }, 1500);
+    }
+  }, 30);
+});
+
+// ── Init ──
+renderContent('home');
+</script>
+</body>
+</html>
