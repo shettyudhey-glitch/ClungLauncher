@@ -27,12 +27,17 @@ import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.UploadFile
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.Tab
+import androidx.compose.material3.TabRow
+import androidx.compose.material3.TabRowDefaults
+import androidx.compose.material3.TabRowDefaults.tabIndicatorOffset
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.foundation.Image
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -75,6 +80,7 @@ fun SkinDialog(onDismiss: () -> Unit) {
     var selectedSkinName by remember { mutableStateOf<String?>(null) }
     var selectedCapeUri by remember { mutableStateOf<Uri?>(null) }
     var selectedCapeName by remember { mutableStateOf<String?>(null) }
+    var selectedTab by remember { mutableIntStateOf(0) } // 0=Skin, 1=Cape
 
     fun copyUriToTempFile(uri: Uri, fileName: String): File {
         val tempFile = File(context.cacheDir, fileName)
@@ -150,79 +156,50 @@ fun SkinDialog(onDismiss: () -> Unit) {
                 }
             }
 
-            Spacer(modifier = Modifier.height(20.dp))
+            Spacer(modifier = Modifier.height(12.dp))
 
-            // Avatar preview — shows skin face if available
-            Box(
-                modifier = Modifier
-                    .size(96.dp)
-                    .clip(CircleShape)
-                    .background(SurfaceCardGrey, CircleShape)
-                    .neonGlowBorder(shape = CircleShape, glowWidth = 1.5.dp, alpha = 0.4f),
-                contentAlignment = Alignment.Center
-            ) {
-                if (skinFaceBitmap != null) {
-                    Image(
-                        bitmap = skinFaceBitmap!!,
-                        contentDescription = "Skin preview",
-                        modifier = Modifier.size(96.dp).clip(CircleShape)
+            // Tab row: Skin / Cape
+            val tabs = listOf("Skin", "Cape")
+            TabRow(
+                selectedTabIndex = selectedTab,
+                containerColor = Color.Transparent,
+                contentColor = NeonRed,
+                indicator = { tabPositions ->
+                    TabRowDefaults.SecondaryIndicator(
+                        modifier = Modifier.tabIndicatorOffset(tabPositions[selectedTab]),
+                        color = NeonRed
                     )
-                } else {
-                    Icon(
-                        imageVector = Icons.Default.Person,
-                        contentDescription = "Skin preview",
-                        tint = NeonRed.copy(alpha = 0.5f),
-                        modifier = Modifier.size(48.dp)
+                },
+                divider = {}
+            ) {
+                tabs.forEachIndexed { index, title ->
+                    Tab(
+                        selected = selectedTab == index,
+                        onClick = { selectedTab = index },
+                        text = {
+                            Text(
+                                title,
+                                color = if (selectedTab == index) NeonRed else TextMuted,
+                                fontSize = 12.sp,
+                                fontWeight = if (selectedTab == index) FontWeight.Bold else FontWeight.Normal
+                            )
+                        }
                     )
                 }
             }
 
-            Spacer(modifier = Modifier.height(8.dp))
+            Spacer(modifier = Modifier.height(16.dp))
 
-            Text(
-                text = selectedSkinName ?: "Default Skin",
-                color = if (selectedSkinUri != null) NeonRed else TextSecondary,
-                fontSize = 12.sp,
-                fontWeight = FontWeight.Medium
-            )
+            if (selectedTab == 0) {
+                // ── Skin Tab Content ──
 
-            Spacer(modifier = Modifier.height(20.dp))
-
-            // 2D skin preview canvas placeholder
-            Box(
+            // 3D skin preview — rotating Steve model with loaded skin texture
+            SkinPreview3D(
                 modifier = Modifier
-                    .fillMaxWidth(0.7f)
-                    .height(120.dp)
+                    .fillMaxWidth()
+                    .height(260.dp)
                     .clip(RoundedCornerShape(12.dp))
-                    .background(SurfaceCardGrey)
-                    .border(0.5.dp, Color(0x33FFFFFF), RoundedCornerShape(12.dp)),
-                contentAlignment = Alignment.Center
-            ) {
-                Column(
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.Center
-                ) {
-                    // Simple flat skin preview: front + back rectangles
-                    Row(
-                        horizontalArrangement = Arrangement.spacedBy(16.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        SkinPreviewMiniature(label = "Front", skinLoaded = selectedSkinUri != null)
-                        SkinPreviewMiniature(label = "Back", skinLoaded = selectedSkinUri != null)
-                    }
-
-                    Spacer(modifier = Modifier.height(8.dp))
-
-                    Text(
-                        text = "2D Skin Preview",
-                        color = TextMuted,
-                        fontSize = 10.sp,
-                        textAlign = TextAlign.Center
-                    )
-                }
-            }
-
-            // ponytail: this is a flat canvas; upgrade to 3D preview using a SurfaceView/OpenGL when needed
+            )
 
             Spacer(modifier = Modifier.height(20.dp))
 
@@ -261,12 +238,11 @@ fun SkinDialog(onDismiss: () -> Unit) {
                 fontSize = 10.sp,
                 textAlign = TextAlign.Center
             )
+            } // end Skin tab
 
-            // ── Cape section ──
-            Spacer(modifier = Modifier.height(16.dp))
-            Box(modifier = Modifier.fillMaxWidth(0.7f).height(0.5.dp).background(Color(0x15FFFFFF)))
-            Spacer(modifier = Modifier.height(12.dp))
-            Text("Cape", color = TextPrimary, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
+            if (selectedTab == 1) {
+                // ── Cape Tab Content ──
+                Text("Cape", color = TextPrimary, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
 
             Spacer(modifier = Modifier.height(10.dp))
 
@@ -325,6 +301,7 @@ fun SkinDialog(onDismiss: () -> Unit) {
                 textAlign = TextAlign.Center,
                 modifier = Modifier.padding(top = 4.dp)
             )
+            } // end Cape tab
 
             Spacer(modifier = Modifier.height(12.dp))
 

@@ -26,6 +26,10 @@ import java.io.IOException;
 
 import git.artdeell.mojo.R;
 
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.InputStream;
+
 
 public class CustomControlsActivity extends BaseActivity implements EditorExitable, CropperUtils.CropperReceiver {
 	private DrawerLayout mDrawerLayout;
@@ -34,9 +38,38 @@ public class CustomControlsActivity extends BaseActivity implements EditorExitab
 	private CropperUtils.CropperReceiver mCropperReceiver;
 	private ActivityResultLauncher<?> mCropperLauncher;
 
+	/** Ensure the default control map JSON exists in the controlmap directory. */
+	private void ensureDefaultControlExists() {
+		File controlDir = new File(Tools.CTRLMAP_PATH);
+		if (!controlDir.exists()) controlDir.mkdirs();
+
+		File defaultFile = new File(Tools.CTRLDEF_FILE);
+		if (!defaultFile.exists()) {
+			try {
+				// Copy default.json from assets to controlmap directory
+				try (InputStream in = getAssets().open("default.json");
+					 FileOutputStream out = new FileOutputStream(defaultFile)) {
+					byte[] buf = new byte[4096];
+					int len;
+					while ((len = in.read(buf)) > 0) out.write(buf, 0, len);
+				}
+			} catch (Exception e) {
+				Tools.showError(this, e);
+			}
+		}
+
+		// Also ensure the default control preference points to a valid file
+		String prefPath = LauncherPreferences.PREF_DEFAULTCTRL_PATH;
+		if (prefPath == null || prefPath.isEmpty() || !new File(prefPath).exists()) {
+			LauncherPreferences.PREF_DEFAULTCTRL_PATH = Tools.CTRLDEF_FILE;
+			LauncherPreferences.DEFAULT_PREF.edit().putString("defaultCtrl", Tools.CTRLDEF_FILE).apply();
+		}
+	}
+
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
+		ensureDefaultControlExists();
 
 		mCropperLauncher = CropperUtils.registerCropper(this, this);
 

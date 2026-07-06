@@ -63,7 +63,7 @@ import com.crafty.launcher.theme.neonGlowBorder
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
-private val Versions = listOf("1.21.4", "1.20.4", "1.20.1", "1.19.4", "1.18.2", "1.16.5", "1.12.2", "1.8.9")
+private val Versions = listOf("1.20", "1.20.1", "1.21", "1.21.1", "1.21.11")
 
 @Composable
 fun ProfileActionPanel(
@@ -113,6 +113,20 @@ fun ProfileActionPanel(
                     },
                 contentAlignment = Alignment.Center
             ) {
+                // Neon red border ring
+                Box(
+                    modifier = Modifier
+                        .size(44.dp)
+                        .clip(CircleShape)
+                        .background(Color.Transparent, CircleShape)
+                        .drawBehind {
+                            drawCircle(
+                                color = NeonRed.copy(alpha = 0.8f),
+                                radius = size.minDimension / 2f,
+                                style = androidx.compose.ui.graphics.drawscope.Stroke(width = 2.5.dp.toPx())
+                            )
+                        }
+                )
                 if (skinFaceBitmap != null) {
                     Image(
                         bitmap = skinFaceBitmap!!,
@@ -120,11 +134,11 @@ fun ProfileActionPanel(
                         modifier = Modifier.size(44.dp).clip(CircleShape)
                     )
                 } else {
-                    Icon(
-                        imageVector = Icons.Default.Person,
-                        contentDescription = "Login",
-                        tint = if (authSession != null) SuccessGreen else TextSecondary,
-                        modifier = Modifier.size(26.dp)
+                    // Default Steve head when no custom skin uploaded
+                    Image(
+                        bitmap = SkinFaceLoader.getDefaultFace().asImageBitmap(),
+                        contentDescription = "Steve head",
+                        modifier = Modifier.size(44.dp).clip(CircleShape)
                     )
                 }
             }
@@ -190,8 +204,9 @@ fun ProfileActionPanel(
             }
             Text(
                 text = when {
-                    isLaunching -> "PREPARING..."
-                    progress > 0f && progress < 1f -> "DOWNLOADING..."
+                    isLaunching && progress <= 0f -> "CHECKING..."
+                    isLaunching && progress in 0f..0.99f -> "DOWNLOADING RUNTIME..."
+                    isLaunching -> "LAUNCHING..."
                     else -> "LAUNCH"
                 },
                 color = Color.White,

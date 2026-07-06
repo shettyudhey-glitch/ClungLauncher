@@ -2,6 +2,7 @@
 package com.crafty.launcher.navigation
 
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Extension
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.PlayArrow
@@ -18,6 +19,7 @@ enum class NavDestination(
     Play("Play", Icons.Default.PlayArrow),
     ModrinthHub("Modrinth", Icons.Default.ShoppingCart),
     Skins("Skins", Icons.Default.Person),
+    Mods("Mods", Icons.Default.Extension),
     Logs("Logs", Icons.Default.Terminal),
     Settings("Settings", Icons.Default.Settings)
 }

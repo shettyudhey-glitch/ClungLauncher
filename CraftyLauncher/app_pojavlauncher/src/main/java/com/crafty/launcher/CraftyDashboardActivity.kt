@@ -27,6 +27,7 @@ class CraftyDashboardActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         CraftyPreferences.init(this)
         com.crafty.backend.ScopedStorageManager.init(filesDir)
+        com.crafty.backend.JvmRuntimeManager.init(filesDir.resolve("runtimes/Internal-21"))
         handleAuthRedirect(intent)
         enableEdgeToEdge()
         setContent {

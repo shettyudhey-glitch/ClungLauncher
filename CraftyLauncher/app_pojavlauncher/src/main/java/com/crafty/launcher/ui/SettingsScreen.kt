@@ -48,11 +48,9 @@ import com.crafty.launcher.theme.TextSecondary
 import com.crafty.launcher.theme.glassSurface
 
 private val Renderers = listOf("VirGL", "Zink", "ANGLE")
-private val LoginMethods = listOf("offline", "microsoft", "custom")
 
 @Composable
 fun SettingsScreen(modifier: Modifier = Modifier) {
-    // Load once from prefs
     var minMemory by remember { mutableStateOf(CraftyPreferences.minMemory.toString()) }
     var maxMemory by remember { mutableStateOf(CraftyPreferences.maxMemory.toString()) }
     var javaPath by remember { mutableStateOf(CraftyPreferences.javaPath) }
@@ -63,8 +61,6 @@ fun SettingsScreen(modifier: Modifier = Modifier) {
     var forceFullscreen by remember { mutableStateOf(CraftyPreferences.forceFullscreen) }
     var showControls by remember { mutableStateOf(CraftyPreferences.showVirtualControls) }
     var gamepad by remember { mutableStateOf(CraftyPreferences.gamepadSupport) }
-    var loginMethod by remember { mutableStateOf(CraftyPreferences.loginMethod) }
-    var username by remember { mutableStateOf(CraftyPreferences.username) }
     var javaRuntime by remember { mutableStateOf(CraftyPreferences.javaRuntime) }
 
     androidx.compose.foundation.lazy.LazyColumn(
@@ -130,18 +126,6 @@ fun SettingsScreen(modifier: Modifier = Modifier) {
                 }
                 SettingToggleRow("Gamepad support", "Map physical gamepad to keyboard", gamepad) {
                     gamepad = it; CraftyPreferences.gamepadSupport = it
-                }
-            }
-        }
-
-        // Account
-        item {
-            SettingsGroup("Account") {
-                SettingDropdown("Login Method", "How to authenticate", loginMethod, LoginMethods) {
-                    loginMethod = it; CraftyPreferences.loginMethod = it
-                }
-                SettingTextField("Username", "Shown in-game", username) {
-                    username = it; CraftyPreferences.username = it
                 }
             }
         }

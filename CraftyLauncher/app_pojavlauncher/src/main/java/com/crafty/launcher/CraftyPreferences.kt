@@ -93,6 +93,41 @@ object CraftyPreferences {
         get() = prefs.getString(KEY_USERNAME, "Steve") ?: "Steve"
         set(v) = prefs.edit().putString(KEY_USERNAME, v).apply()
 
+    // Persisted session — survives app restarts
+    var sessionUsername: String
+        get() = prefs.getString("session_username", "") ?: ""
+        set(v) = prefs.edit().putString("session_username", v).apply()
+
+    var sessionUuid: String
+        get() = prefs.getString("session_uuid", "") ?: ""
+        set(v) = prefs.edit().putString("session_uuid", v).apply()
+
+    var sessionAccessToken: String
+        get() = prefs.getString("session_access_token", "") ?: ""
+        set(v) = prefs.edit().putString("session_access_token", v).apply()
+
+    var sessionUserType: String
+        get() = prefs.getString("session_user_type", "") ?: ""
+        set(v) = prefs.edit().putString("session_user_type", v).apply()
+
+    val hasActiveSession: Boolean
+        get() = sessionUsername.isNotBlank() && sessionUserType.isNotBlank()
+
+    fun saveSession(username: String, uuid: String, accessToken: String?, userType: String) {
+        sessionUsername = username
+        sessionUuid = uuid
+        sessionAccessToken = accessToken ?: ""
+        sessionUserType = userType
+        this.username = username
+    }
+
+    fun clearSession() {
+        sessionUsername = ""
+        sessionUuid = ""
+        sessionAccessToken = ""
+        sessionUserType = ""
+    }
+
     // Version
     var selectedVersion: String
         get() = prefs.getString(KEY_SELECTED_VERSION, "1.20.4") ?: "1.20.4"
